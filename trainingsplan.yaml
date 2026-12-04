@@ -2143,6 +2143,152 @@ monate:
           * Wer hat seinen ersten Aufschlag von oben über das Netz geschlagen?
 
           **Trainer-Details:** Rekorde und Aufsteiger kurz notieren. Lob für Verbesserung, nicht nur für die Besten.
+    - name: Spieltag-Vorbereitung Fr
+      datum: 2026-12-04
+      tag: Freitag
+      dauer: 120
+      titel: 'Spieltag-Vorbereitung: spielen, spielen, aufschlagen'
+      schwerpunkt:
+        kurz: 'Erst sicher, dann scharf!'
+        achte_auf: 'Vor jedem Aufschlag das Ritual: Ball zweimal prellen, durchatmen, Ziel anschauen. Ein sicherer Aufschlag ins Feld ist mehr wert als ein harter ins Netz. Vor jedem gegnerischen Aufschlag sagt ein Kind die Mitte an („Mitte ich!“).'
+        sag_dazu: 'Prellen, atmen, Ziel!'
+      uebungen:
+      - icon: 🏃‍♂️
+        phase: Warm-up
+        dauer: 10
+        titel: Lieblings-Fangspiel mit Ball
+        bild: bilder/lieblings-fangspiel.svg
+        inhalt: |-
+          **Ablauf:** Fangspiel in einem Volleyballfeld, 2 Fänger mit Leibchen. Die Kinder wählen eines der Fangspiele aus den letzten Wochen.
+
+          * Alle, die nicht fangen, prellen dabei einen Ball. Wer den Ball verliert, ist auch gefangen.
+          * Nach 2 Minuten neue Fänger.
+          * Zum Schluss jedes Kind mit Ball: 20x sich selbst hochpritschen, 20x hochbaggern.
+
+          **Trainer-Details:** Kurz halten, heute geht es ums Spielen. Gute Laune vor dem Spieltag.
+      - icon: 🎯
+        phase: Einspielen
+        dauer: 10
+        titel: Einspielen wie am Spieltag (die Kinder führen)
+        bild: bilder/paare-halle.svg
+        inhalt: |-
+          **Ablauf:** Derselbe Ablauf wie beim Einspielen am Spieltag. Die Kinder starten und wechseln selbst, ohne Ansage vom Trainer:
+
+          * 3 Minuten Pritschen, 3 Minuten Baggern, 2 Minuten im Wechsel.
+          * 2 Minuten Aufschläge über das Netz zum Partner, mit Ritual (prellen, atmen, Ziel).
+
+          **Trainer-Details:** Nur eingreifen, wenn ein Paar nicht weiterweiß. So läuft es am Wochenende auch.
+        varianten:
+          6-8: Alle gleichzeitig in Paaren, Trainer wirft bei Bedarf selbst einem Paar zu.
+          9-12: Paare an Wand, Netz und Hallenmitte verteilen. Bei Ballmangel 3er-Gruppen mit fliegendem Wechsel nach 10 Kontakten.
+      - icon: 🎯
+        phase: Aufschlag
+        dauer: 15
+        titel: 'Aufschlag-Battle: Team, Einzelversuch, Serie'
+        bild: bilder/aufschlag-challenge.svg
+        inhalt: |-
+          **Ablauf:** Zwei Teams, jedes auf einer Feldseite an der Aufschlaglinie (Distanz nach Stufe). Drei Runden:
+
+          * **Team-Battle (5 Min):** Alle schlagen gleichzeitig auf die andere Seite auf. Jeder Aufschlag im Feld = 1 Punkt fürs Team. Erstes Team mit 30 Punkten gewinnt.
+          * **Spieltag-Runde (5 Min):** Jedes Kind schlägt einzeln auf, alle schauen zu, nur ein Versuch wie im Spiel. Das Team feuert an. Zwei Durchgänge.
+          * **Serie (5 Min):** Wer schafft 3 Aufschläge in Folge ins Feld? Wer es schafft, geht eine Stufe weiter nach hinten oder zielt auf die hintere Feldhälfte.
+          * 🟢 Aufschlag aus 4–5 m.
+          * 🔵 Von der halben Spielfeldlänge.
+          * 🔴 Von der Grundlinie, Ziel ist die hintere Feldhälfte.
+
+          **Trainer-Details:** Am Spieltag entscheiden die Aufschläge oft das Spiel. Jedes Kind soll seine sichere Distanz kennen und am Wochenende von dort aufschlagen. Wer daneben schlägt, wird abgeklatscht, nicht kritisiert.
+        varianten:
+          6-8: Ein Feld, alle schlagen von einer Seite auf, ein Kind sammelt gegenüber und wechselt nach 2 Minuten.
+          9-12: Ein Volleyballfeld, zwei Teams, bei Ballmangel in zwei Wellen aufschlagen.
+      - icon: 🧠
+        phase: Spielform
+        dauer: 15
+        titel: Aufschlag gegen Annahme
+        bild: bilder/sideout.svg
+        inhalt: |-
+          **Ablauf:** Auf jeder Feldseite ein Team. Auf der einen Seite 3 Aufschläger, auf der anderen 2 Annehmer und 1 Zuspieler am Netz (oder die Aufstellung vom Spieltag).
+
+          * Vor jedem Aufschlag sagt ein Annehmer die Mitte an.
+          * Annahme kommt so zum Zuspieler, dass er pritschen kann: 1 Punkt fürs Annahme-Team.
+          * Aufschlag ins Netz oder ins Aus: 1 Punkt fürs Annahme-Team.
+          * Ass (Ball fällt ohne Berührung oder Annahme springt weg): 1 Punkt für die Aufschläger.
+          * Nach 5 Aufschlägen pro Aufschläger tauschen die Teams, im Annahme-Team rotieren die Positionen.
+          * 🟢 Aufschlag aus 4–5 m, die Annahme darf gefangen werden.
+          * 🔵 Aufschlag von der halben Feldlänge.
+          * 🔴 Aufschlag von der Grundlinie, nach der Annahme wird der Ballwechsel zu Ende gespielt.
+
+          **Trainer-Details:** Beide Seiten üben ihre Spielsituation: Aufschlag unter Druck und Annahme mit Abstimmung. Coachen nur mit einem Satz: „Prellen, atmen, Ziel!“ oder „Mitte ansagen!“.
+        varianten:
+          6-8: Ein Feld, 3 gegen 3. Ein Kind zählt Punkte, wenn 7 oder 8 da sind, und wechselt nach jeder Runde ein.
+          9-12: Zwei Felder (oder Netz quer teilen), je 3 Aufschläger gegen 3 Annehmer. Übrige Kinder holen Bälle und wechseln ein.
+      - icon: 🧠
+        phase: Spielform
+        dauer: 20
+        titel: 'Kaiserturnier 3:3: Aufschlag zählt'
+        bild: bilder/kaiser-3v3.svg
+        inhalt: |-
+          **Ablauf:** Kaiserturnier auf mehreren Kleinfeldern, kurze Spiele bis 5 Punkte (oder 4 Minuten). Gewinner rutschen ein Feld hoch, Verlierer eins runter.
+
+          * Jeder Ballwechsel startet mit Aufschlag, wie im Spiel.
+          * Aufschlag ins Netz oder ins Aus: 2 Punkte für den Gegner. So lohnt sich sicher aufschlagen.
+          * Ass: 2 Punkte.
+          * Vor jedem Aufschlag die Mitte ansagen.
+          * Nach jeder zweiten Runde die Teams mischen.
+          * 🟢 Einsteigerfeld: Die Annahme darf gefangen werden.
+          * 🔵 Mittlere Felder: Kein Fangen.
+          * 🔴 Kaiserfeld: 3 Kontakte Pflicht.
+
+          **Trainer-Details:** Viele kurze Spiele bedeuten viele Aufschläge und viele Ballwechsel. Wenn am Spieltag 2:2 gespielt wird, dasselbe Turnier als 2:2.
+        varianten:
+          6-8: Bei 6 Kindern ein Feld 3:3, sonst 2:2 auf zwei Feldern. Das Siegerteam bleibt auf dem Kaiserfeld.
+          9-12: Zwei Felder 3:3, übrige Kinder pfeifen und wechseln nach jeder Runde ein.
+      - icon: 🧠
+        phase: Spielform
+        dauer: 20
+        titel: Spielstand-Spiele (enge Satzenden)
+        bild: bilder/4v4-spielstand.svg
+        inhalt: |-
+          **Ablauf:** In der Spielform vom Spieltag (2:2 oder 3:3). Jedes Spiel startet mit einem vorgegebenen Spielstand und geht bis 15:
+
+          * **12:12:** Wer behält die Nerven?
+          * **11:14:** Ein Team liegt zurück und muss aufholen. Das zurückliegende Team schlägt auf.
+          * **14:14:** Zwei Punkte Vorsprung zum Sieg.
+          * Nach jedem Spiel neue Gegner.
+
+          **Trainer-Details:** Die Kinder lernen, mit Druck umzugehen, gerade beim Aufschlag. Nach den Spielen kurz fragen: Was hat geholfen, als es eng wurde? (Typische Antworten: sicher aufschlagen, laut rufen, hoch spielen.)
+        varianten:
+          6-8: 2–3 Kleinfelder; wer gerade frei ist, zählt Punkte oder spielt Ballholer und wechselt nach jedem Spiel ein.
+          9-12: 4–5 Kleinfelder quer zur Halle (Leinen/Langbänke). Kein Kind wartet länger als ein Spiel.
+      - icon: 🏆
+        phase: Abschlussspiel
+        dauer: 25
+        titel: 'Generalprobe: Mini-Spieltag'
+        bild: bilder/3v3-turnier.svg
+        inhalt: |-
+          **Ablauf:** Teams und Spielform wie am Spieltag. Kleines Turnier, jeder gegen jeden, Sätze bis 15 (oder 7 Minuten).
+
+          * Vor dem ersten Spiel: Teamkreis, Schlachtruf, Aufstellung und Aufschlagreihenfolge festlegen.
+          * Gespielt wird nach Wettkampfregeln, Aufschlag von der Distanz, die jedes Kind am Spieltag nimmt.
+          * Jedes Team darf pro Satz eine Auszeit nehmen. In der Auszeit sagt jedes Kind einen Satz (z. B. „Wir rufen lauter“).
+          * Wer gerade frei ist, pfeift und zählt als Schiedsrichter.
+
+          **Trainer-Details:** Die Kinder erleben, wie der Spieltag abläuft: Begrüßung, Schlachtruf, Auszeit, Seitenwechsel, Abklatschen mit dem Gegner am Ende. Der Trainer coacht nur in den Auszeiten, so wie am Wochenende.
+        varianten:
+          6-8: Zwei Teams spielen, das dritte Team pfeift und zählt. Nach jedem Satz wechseln.
+          9-12: Zwei Felder gleichzeitig, Turnierplan an die Tafel. Freie Kinder sind Schiedsrichter.
+      - icon: 🧘
+        phase: Abschluss
+        dauer: 5
+        titel: Spieltag-Kreis
+        inhalt: |-
+          **Ablauf:** Alle im Kreis.
+
+          * Jedes Kind nennt einen Moment von heute, auf den es stolz ist.
+          * Jedes Kind sagt, von wo es am Wochenende aufschlägt.
+          * Kurz klären: Wann treffen wir uns, was kommt in die Tasche (Trikot, Trinkflasche, Hallenschuhe, Snack)?
+          * Gemeinsamer Schlachtruf.
+
+          **Trainer-Details:** Mit einem guten Gefühl in den Spieltag gehen. Lob für Mut beim Aufschlag und für Teamgeist, nicht nur für Siege.
     - name: TE 6
       tag: Freitag
       dauer: 120
