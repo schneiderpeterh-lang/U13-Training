@@ -2289,7 +2289,321 @@ monate:
           * Gemeinsamer Schlachtruf.
 
           **Trainer-Details:** Mit einem guten Gefühl in den Spieltag gehen. Lob für Mut beim Aufschlag und für Teamgeist, nicht nur für Siege.
+    - name: Grundlagen Mi
+      datum: 2026-12-09
+      tag: Mittwoch
+      dauer: 90
+      titel: 'Grundlagen: Pritschen (und Bagger)'
+      schwerpunkt:
+        kurz: 'Körbchen über der Stirn, Beine strecken'
+        achte_auf: 'Bei jedem Pritschen stehen die Hände schon als Körbchen eine Faust breit über der Stirn, bevor der Ball kommt (Daumen zur Nase, Finger gespreizt). Gespielt wird aus den Beinen: erst Knie beugen, dann in einer Welle strecken. Wer mit den Armen „schubst“, geht zurück zu Fangen und Hochdrücken.'
+        sag_dazu: 'Körbchen hoch, Beine strecken!'
+      uebungen:
+      - icon: 🏃‍♂️
+        phase: Warm-up
+        dauer: 10
+        titel: 'Ballschule: Jeder hat einen Ball'
+        bild: bilder/ballschule.svg
+        inhalt: |-
+          **Ablauf:** Jedes Kind mit eigenem Ball frei in der Halle, auf Pfiff wechselt die Aufgabe alle 45–60 Sekunden.
+
+          * Laufen und Ball beidhändig prellen, auf Pfiff tiefe Grundstellung, Ball dabei weiterprellen.
+          * Ball hochwerfen, darunterlaufen und **über der Stirn** im Körbchen fangen.
+          * Ball hochwerfen, auf „Brett!“ unter den Ball laufen und ihn vom Brett einmal hochspringen lassen, dann fangen.
+          * Zum Schluss: 20x sich selbst hochpritschen, 20x hochbaggern.
+
+          **Trainer-Details:** Diese Woche geht es nur um Pritschen und Baggern. Schon im Aufwärmen jeden Ball mit Körbchen oder Brett annehmen.
+        varianten:
+          6-8: Trainer macht mit und gibt Tempo vor.
+          9-12: Zwei Kinder dürfen abwechselnd eine Aufgabe ansagen.
+      - icon: ✋
+        phase: Handhaltung
+        dauer: 10
+        titel: 'Körbchen-Check: Fenster, Handabdruck, Freeze'
+        bild: bilder/handhaltung-merkbild.svg
+        inhalt: |-
+          **Ablauf:** Paare mit einem Ball. Ein Kind übt, der Partner prüft die 3 Merkpunkte. Nach jeder Aufgabe tauschen.
+
+          * **Fenster:** Daumen und Zeigefinger bilden ein Dreieck, durch das Fenster den Partner anschauen, Hände eine Faust breit vor und über die Stirn.
+          * **Handabdruck:** Hände mit gespreizten Fingern von oben auf den Ball legen, in dieser Form aufheben und über die Stirn führen.
+          * **Fallen lassen:** Ball mit gestreckten Armen über den Kopf halten, loslassen und leise im Körbchen fangen.
+          * **Freeze:** Partner wirft hoch zu, Kind fängt im Körbchen und friert ein. Der Partner prüft und gibt einen Punkt, wenn alles stimmt.
+          * 🟢 Softball oder Luftballon.
+          * 🔵 Ball aus 1 m Höhe zugeworfen, fangen und 3 Sekunden halten.
+          * 🔴 Ball fangen und sofort ganz kurz zurückdrücken (nur Finger und Handgelenke).
+
+          **Trainer-Details:** **Die 3 Merkpunkte (Körbchen):** 1. Daumen zeigen zur Nase, nicht nach vorn. 2. Finger weit gespreizt, nur die Finger berühren den Ball. 3. Hände eine Faust breit über und vor der Stirn, Ellbogen schräg nach außen. Seit Monat 1 schleichen sich Fehler ein, deshalb heute bewusst noch einmal ganz von vorn.
+        varianten:
+          6-8: Trainer korrigiert jedes Kind einzeln mit den Händen am Ball.
+          9-12: Zwei Paare bilden eine Gruppe, ein Paar übt, das andere prüft mit.
+      - icon: 🧱
+        phase: Basics
+        dauer: 10
+        titel: Pritschen aus den Beinen
+        bild: bilder/pritschen-beine.svg
+        inhalt: |-
+          **Ablauf:** Jedes Kind mit eigenem Ball. Drei Aufgaben, Trainer zählt laut mit.
+
+          * **Hocke und hoch (3 Min):** Ball im Körbchen über der Stirn, tief in die Knie. Beine strecken und den Ball senkrecht hochdrücken, wieder fangen.
+          * **Höhen-Treppe (4 Min):** Pritschen allein. Trainer ruft „1!“, „2!“ oder „3!“ für 1 m, 2 m oder 3 m Ballhöhe. Höher wird es durch mehr Beine, nicht durch mehr Arme.
+          * **Wand (3 Min):** Rechter Fuß eine halbe Fußlänge vor. 10 Pässe gegen die Wand aus 3 m, jeder Pass mit Strecken bis auf die Zehenspitzen.
+          * 🟢 Bei jeder Aufgabe fangen und aus dem Körbchen hochdrücken, Treppe nur 1 m und 2 m.
+          * 🔵 Durchgehend pritschen. Ziel: 3 Treppen-Runden ohne Fehler.
+          * 🔴 Wand aus 4 m, oder abwechselnd tiefer und hoher Ball.
+
+          **Trainer-Details:** Beine, Rumpf und Arme strecken in einer Welle. Gute Pritscher landen nach dem Pass auf den Zehenspitzen.
+        varianten:
+          6-8: Alle gleichzeitig, Trainer macht die Höhen-Treppe vor und zählt.
+          9-12: Zwei Gruppen, eine an der Wand, eine frei in der Halle, nach 5 Minuten wechseln.
+      - icon: 🎯
+        phase: Technik I
+        dauer: 15
+        titel: 'Pritschen im Paar: Werfen – Pritschen – Rekord'
+        bild: bilder/pritschen-paar.svg
+        inhalt: |-
+          **Ablauf:** Paare, 3–4 m Abstand, ein Ball pro Paar.
+
+          * **Werfen – Pritschen (5 Min):** A wirft hoch zu B, B pritscht zurück, A fängt. Nach 10 Bällen tauschen.
+          * **Pritschen – Fangen – Pritschen (5 Min):** B pritscht zu A, A fängt im Körbchen und pritscht aus dem Körbchen zurück.
+          * **Rekord (5 Min):** Durchgehend pritschen, Kontakte zählen. Jedes Paar versucht, seinen Rekord aus Monat 1 zu schlagen.
+          * 🟢 Abstand 2–3 m, Fangen erlaubt.
+          * 🔵 Abstand 4 m, Rekord ohne Fangen.
+          * 🔴 Abstand 5 m, nach jedem Pass einmal in die Hocke.
+
+          **Trainer-Details:** Unter den Ball laufen, dann stoppen, dann spielen. Wer den Ball vor dem Gesicht spielt, ist zu spät. Rekorde für den Abschluss merken.
+        varianten:
+          6-8: Alle gleichzeitig in Paaren, Trainer wirft bei Bedarf selbst einem Paar zu.
+          9-12: Paare an Wand, Netz und Hallenmitte verteilen. Bei Ballmangel 3er-Gruppen mit fliegendem Wechsel nach 10 Kontakten.
+      - icon: 🧱
+        phase: Basics Bagger
+        dauer: 10
+        titel: 'Brett-Polizei: Hände, Arme, Beine'
+        bild: bilder/bagger-merkbild.svg
+        inhalt: |-
+          **Ablauf:** Paare mit einem Ball. Ein Kind übt, der Partner ist die „Brett-Polizei“ und prüft die 3 Merkpunkte. Für jede saubere Ausführung gibt es einen Punkt. Nach jeder Aufgabe tauschen.
+
+          * **Brett in 1 Sekunde:** Locker laufen, auf „Brett!“ sofort stehen, Knie beugen, Brett zeigen.
+          * **Treffpunkt:** Polizei lässt den Ball aus 30 cm auf das Brett fallen. Er trifft eine Handbreit über den Handgelenken und springt senkrecht zurück.
+          * **Brett-Schieber:** Polizei hält den Ball vor dem Bauch fest. Das Kind schiebt mit dem Brett nur durch Strecken der Beine.
+          * 🟢 Softball, Treffpunkt aus 30 cm.
+          * 🔵 Treffpunkt aus 60 cm, Ball springt zur Polizei zurück.
+          * 🔴 Treffpunkt aus 1 m, danach 5 Bagger allein ohne Fehler.
+
+          **Trainer-Details:** **Die 3 Merkpunkte (Brett):** 1. Hand in Hand legen, Daumen liegen parallel nebeneinander. 2. Arme gestreckt, Ellbogen zusammen, so wird das Brett flach. 3. Knie gebeugt, Ball vor dem Körper treffen, gespielt wird aus den Beinen, nicht aus den Armen.
+        varianten:
+          6-8: Trainer geht von Paar zu Paar und ist bei einer Aufgabe selbst die Polizei.
+          9-12: Zwei Paare bilden eine Gruppe, ein Paar übt, das andere prüft mit.
+      - icon: 🎯
+        phase: Technik II
+        dauer: 15
+        titel: Wechselspiel Pritsche/Bagger
+        bild: bilder/wechselspiel.svg
+        inhalt: |-
+          **Ablauf:** Paare, 4 m Abstand. A spielt abwechselnd hoch (Pritschball) und kurz oder tief (Baggerball). Nach 10 Bällen tauschen.
+
+          * Hoher Ball: unter den Ball laufen, Körbchen über der Stirn, pritschen.
+          * Tiefer Ball: Brett bauen, Knie runter, baggern.
+          * 🟢 A wirft, B entscheidet: hoch = Pritsche, tief = Bagger, A fängt.
+          * 🔵 A pritscht und baggert, B spielt zurück.
+          * 🔴 Durchgehend ohne Fangen, Ziel 20 in Folge.
+
+          **Trainer-Details:** Entscheidung früh treffen. Häufiger Fehler: Ein Pritschball wird gebaggert, weil die Beine zu spät kommen. Dann laut „Laufen!“ rufen.
+        varianten:
+          6-8: Alle gleichzeitig in Paaren, Trainer wirft bei Bedarf selbst einem Paar zu.
+          9-12: Paare an Wand, Netz und Hallenmitte verteilen. Bei Ballmangel 3er-Gruppen mit fliegendem Wechsel nach 10 Kontakten.
+      - icon: 🏆
+        phase: Abschlussspiel
+        dauer: 15
+        titel: 'Kooperativ-Rekord über die Leine: Paar und Paar'
+        bild: bilder/2v2-kooperativ.svg
+        inhalt: |-
+          **Ablauf:** Zwei Paare an einer Leine oder am Netz, ein Ball. Beide Paare spielen miteinander, nicht gegeneinander.
+
+          * Jedes Paar spielt den Ball zweimal (Annahme, Pass zum Partner), dann über die Leine.
+          * Gezählt werden die Bälle über die Leine ohne Fehler. Rekord ansagen, dann neu starten.
+          * Nach 7 Minuten neue Paare.
+          * 🟢 Der erste Ball darf gefangen und aus dem Körbchen gepritscht werden.
+          * 🔵 Kein Fangen, Ball über die Leine immer mit Pritsche.
+          * 🔴 Erster Kontakt Bagger, zweiter Kontakt Pritsche, Pflicht.
+
+          **Trainer-Details:** Kein Aufschlag, gestartet wird mit einem Einwurf. So bleibt der Fokus auf sauberen Pritschen und Baggern. Lob für ruhige, hohe Bälle, nicht für harte.
+        varianten:
+          6-8: Zwei Felder mit je zwei Paaren; bei ungerader Zahl spielt ein Dreier wie ein Paar.
+          9-12: Drei Felder quer zur Halle, Paare rotieren nach jeder Runde ein Feld weiter.
+      - icon: 🧘
+        phase: Abschluss
+        dauer: 5
+        titel: Pritsch-Rekord
+        inhalt: |-
+          **Ablauf:** Kurz im Kreis sitzen.
+
+          * Jedes Paar nennt seinen Pritsch-Rekord von heute.
+          * Jedes Kind zeigt einmal das Körbchen, alle prüfen mit.
+
+          **Trainer-Details:** Rekorde notieren, am Freitag wird der Bagger-Rekord ergänzt.
+    - name: Grundlagen Fr
+      datum: 2026-12-11
+      tag: Freitag
+      dauer: 120
+      titel: 'Grundlagen: Baggern (und Pritschen)'
+      schwerpunkt:
+        kurz: 'Brett ruhig, die Beine spielen'
+        achte_auf: 'Beim Baggern bleibt das Brett ruhig und gestreckt, Ellbogen zusammen. Die Kinder laufen zuerst unter den Ball, stoppen und spielen dann aus den Beinen. Kein Ausholen und kein Hochreißen der Arme über die Schulter.'
+        sag_dazu: 'Knie runter, nicht die Arme!'
+      uebungen:
+      - icon: 🏃‍♂️
+        phase: Warm-up
+        dauer: 15
+        titel: Brett-Fangen
+        bild: bilder/brett-fangen.svg
+        inhalt: |-
+          **Ablauf:** Fangspiel in einem Volleyballfeld, 2 Fänger mit Leibchen. Ein paar Bälle liegen am Rand.
+
+          * Wer gefangen wird, friert sofort in der Annahme-Stellung ein: Füße schulterbreit, Knie gebeugt, Brett vor dem Körper.
+          * **Befreien:** Ein Retter holt einen Ball vom Rand und lässt ihn aus Kopfhöhe auf das Brett fallen. Springt der Ball hoch und der Eingefrorene fängt ihn, ist er frei.
+          * Ein Eingefrorener mit krummen Armen oder geraden Beinen darf nicht befreit werden. Die Retter kontrollieren das.
+          * Alle 2 Minuten neue Fänger. Danach 3 Minuten Mobilisation: Armkreisen, Ausfallschritte, Sidesteps mit Bodenberührung.
+          * Zum Schluss jedes Kind mit Ball: 20x hochbaggern.
+
+          **Trainer-Details:** Der Trainer prüft im Vorbeigehen die stehenden Bretter. Lob für schnelle, saubere Bretter.
+      - icon: 🧱
+        phase: Basics
+        dauer: 10
+        titel: 'Tiefer Bagger: Knie runter, nicht die Arme'
+        bild: bilder/bagger-tief.svg
+        inhalt: |-
+          **Ablauf:** Paare, 3 m Abstand. 10 Würfe, dann wechseln.
+
+          * **Ohne Ball (2 Min):** Ausfallschritt nach vorn, Po tief, Brett flach knapp über dem Boden. 5x links, 5x rechts.
+          * **Ball vom Boden:** Ball liegt vor B. B schiebt das Brett im Ausfallschritt unter den Ball und hebt ihn aus den Beinen hoch zum Partner.
+          * **Geworfene tiefe Bälle:** A wirft flach auf die Knie von B, B baggert zurück.
+          * 🟢 Ball wird gerollt, B stoppt ihn mit dem Brett und spielt ihn hoch.
+          * 🔵 Flacher Wurf auf die Knie.
+          * 🔴 A wirft 1–2 Schritte vor B. Ziel: 7 von 10 fangbar.
+
+          **Trainer-Details:** **Die 3 Merkpunkte (Brett):** 1. Hand in Hand legen, Daumen liegen parallel nebeneinander. 2. Arme gestreckt, Ellbogen zusammen, so wird das Brett flach. 3. Knie gebeugt, Ball vor dem Körper treffen, gespielt wird aus den Beinen, nicht aus den Armen.
+        varianten:
+          6-8: Alle gleichzeitig in Paaren, Trainer wirft bei Bedarf selbst einem Paar zu.
+          9-12: Paare an Wand, Netz und Hallenmitte verteilen. Bei Ballmangel 3er-Gruppen mit fliegendem Wechsel nach 10 Kontakten.
+      - icon: 🎯
+        phase: Technik I
+        dauer: 15
+        titel: 'Bagger-Beinarbeit: laufen, stoppen, spielen'
+        bild: bilder/bagger-beinarbeit.svg
+        inhalt: |-
+          **Ablauf:** Paare. A wirft den Ball 1–3 Schritte neben, vor oder hinter B. B läuft hin, stoppt in der Grundstellung und baggert zurück zu A. 10 Würfe, dann tauschen.
+
+          * Erst laufen, dann das Brett bauen. Wer mit ausgestrecktem Brett läuft, ist zu langsam.
+          * Beim Spielen stehen beide Füße fest, der Bauchnabel zeigt zu A.
+          * 🟢 Nur 1 Schritt zur Seite, A fängt jeden Ball.
+          * 🔵 2 Schritte in alle Richtungen.
+          * 🔴 3 Schritte, A baggert statt zu werfen. Ziel: 8 von 10 fangbar.
+
+          **Trainer-Details:** Kurze, schnelle Schritte (Sidestep), kein Hinterherstrecken der Arme. Ein Ball, den man nur mit einem Arm erreicht, ist ein Zeichen für zu späte Beine.
+        varianten:
+          6-8: Alle gleichzeitig in Paaren, Trainer wirft bei Bedarf selbst einem Paar zu.
+          9-12: Paare an Wand, Netz und Hallenmitte verteilen. Bei Ballmangel 3er-Gruppen mit fliegendem Wechsel nach 10 Kontakten.
+      - icon: 🎯
+        phase: Technik II
+        dauer: 15
+        titel: 'Brett kippen: Schultern zum Ziel'
+        bild: bilder/bagger-kippen.svg
+        inhalt: |-
+          **Ablauf:** 3er-Gruppen im rechten Winkel. A wirft von der Seite zu B, B baggert nach vorn zu C. C fängt. Nach 8 Würfen Rollen tauschen, danach A auf die andere Seite.
+
+          * Vor dem Ball dreht B die Schultern zu C. Das Brett zeigt zu C, nicht zum Werfer.
+          * Bei Bällen von rechts: rechte Schulter etwas tiefer, das Brett kippt zum Ziel. Von links umgekehrt.
+          * 🟢 A wirft auf den Bauch von B, kleiner Winkel.
+          * 🔵 Voller rechter Winkel, C soll ohne Schritt fangen können.
+          * 🔴 A wirft 1 Schritt neben B. Ziel: 6 von 8 bei C.
+
+          **Trainer-Details:** Der Ball fliegt dahin, wohin das Brett zeigt. Blick zum Ball, Bauchnabel zum Ziel.
+        varianten:
+          6-8: Zwei 3er-Gruppen plus ein Paar; das Paar spielt die gleiche Aufgabe ohne Mittelmann.
+          9-12: Drei bis vier 3er-Gruppen gleichzeitig, jede mit eigenem Ball.
+      - icon: 🎯
+        phase: Technik III
+        dauer: 15
+        titel: 'Pritschen zum Ziel: erst drehen, dann spielen'
+        bild: bilder/pritschen-drehen.svg
+        inhalt: |-
+          **Ablauf:** 4er-Gruppen. A wirft hoch zu B in der Mitte. Links und rechts von B steht je ein Fänger C. Wenn der Ball oben ist, ruft A „Links!“ oder „Rechts!“. B dreht sich unter dem Ball zum genannten C und pritscht zu ihm. Nach 8 Bällen rotieren.
+
+          * Gesicht und Bauchnabel zeigen beim Pass zum Ziel. Erst drehen, dann spielen.
+          * 🟢 A ruft schon vor dem Wurf, B darf fangen, drehen und aus dem Körbchen pritschen.
+          * 🔵 Ruf, wenn der Ball oben ist. C fängt ohne Schritt.
+          * 🔴 Ruf erst kurz vor dem Kontakt, oder A baggert statt zu werfen.
+
+          **Trainer-Details:** Körbchen über der Stirn wie am Mittwoch. Kurze, schnelle Schritte unter den Ball, die Füße zeigen zum Ziel.
+        varianten:
+          6-8: Eine 4er-Gruppe plus eine 3er-Gruppe; dort gibt es nur ein Ziel, das die Seite wechselt.
+          9-12: Drei 4er-Gruppen gleichzeitig, Fänger wechseln nach jedem Durchgang ins Werfen.
+      - icon: 🎯
+        phase: Technik IV
+        dauer: 15
+        titel: 'Dauer-Dreieck: Bagger – Pritsche – Pritsche'
+        bild: bilder/dreieck-bpf.svg
+        inhalt: |-
+          **Ablauf:** 3er-Gruppen im Dreieck, 3–4 m Abstand. A wirft zu B, B baggert zu C, C pritscht zu A. Nach 8 Bällen Positionen im Uhrzeigersinn wechseln.
+
+          * Der erste Kontakt ist immer ein Bagger, der zweite eine Pritsche, wie im Spiel.
+          * Kontakte ohne Fehler zählen, Gruppenrekord ansagen.
+          * 🟢 A fängt den Ball und wirft neu, jede Station darf einmal fangen.
+          * 🔵 A pritscht den Ball weiter zu B, Dreieck läuft ohne Fangen.
+          * 🔴 Dreieck läuft durchgehend, Ziel 15 Kontakte in Folge.
+
+          **Trainer-Details:** Ruhige, hohe Bälle. Der Bagger muss so hoch kommen, dass C pritschen kann. Sonst wieder mit Fangen starten.
+        varianten:
+          6-8: Zwei 3er-Gruppen plus ein Paar; das Paar spielt Bagger – Pritsche im Wechsel.
+          9-12: Drei bis vier 3er-Gruppen gleichzeitig, jede mit eigenem Ball.
+      - icon: 🧠
+        phase: Spielform
+        dauer: 15
+        titel: '2:2 mit Pflichtpass: erst Bagger, dann Pritsche'
+        bild: bilder/2v2-pflichtpass.svg
+        inhalt: |-
+          **Ablauf:** 2:2 auf Kleinfeldern. Start mit Einwurf statt Aufschlag.
+
+          * Jedes Team spielt den Ball zweimal: der erste Kontakt ist ein Bagger, der zweite eine Pritsche über das Netz.
+          * Punkt nur, wenn beide Kontakte gespielt wurden.
+          * 🟢 Der erste Ball darf gefangen und aus dem Körbchen gepritscht werden.
+          * 🔵 Kein Fangen.
+          * 🔴 Drei Kontakte Pflicht: Bagger – Pritsche – Pritsche.
+
+          **Trainer-Details:** Lob für jeden Ballwechsel mit sauberem Bagger und Pritsche, nicht für den Punkt.
+        varianten:
+          6-8: 2–3 Kleinfelder; wer gerade frei ist, zählt Punkte oder spielt Ballholer und wechselt nach jedem Spiel ein.
+          9-12: 4–5 Kleinfelder quer zur Halle (Leinen/Langbänke). Kein Kind wartet länger als ein Spiel.
+      - icon: 🏆
+        phase: Abschlussspiel
+        dauer: 15
+        titel: 'Kaiserturnier 2:2: nur Bagger und Pritsche'
+        bild: bilder/kaiser-2v2.svg
+        inhalt: |-
+          **Ablauf:** Mehrere Kleinfelder nebeneinander (2:2). Feld 1 = Kaiserfeld, letztes Feld = Einsteigerfeld. Runden à 3 Minuten, Start mit Einwurf.
+
+          * Gewinner rutscht ein Feld hoch, Verlierer ein Feld runter.
+          * Ball über das Netz nur mit Pritsche oder Bagger, kein Schlag.
+          * Im Einsteigerfeld darf ein Ball pro Ballwechsel gefangen werden.
+          * Kaiserfeld: zwei Kontakte Pflicht.
+
+          **Trainer-Details:** Viele kurze Spiele, viele Kontakte. Auch im Spiel auf Körbchen und Brett achten.
+        varianten:
+          6-8: 2–3 Kleinfelder; wer gerade frei ist, zählt Punkte und wechselt nach jeder Runde ein.
+          9-12: 4–5 Kleinfelder quer zur Halle. Kein Kind wartet länger als eine Runde.
+      - icon: 🧘
+        phase: Abschluss
+        dauer: 5
+        titel: Grundlagen-Rekord
+        inhalt: |-
+          **Ablauf:** Kurz im Kreis sitzen.
+
+          * Jedes Kind nennt seinen besten Rekord der Woche (Pritschen oder Baggern).
+          * Jedes Kind zeigt einmal Brett und Körbchen, die anderen prüfen die Merkpunkte.
+
+          **Trainer-Details:** Rekorde zu denen vom Mittwoch notieren. Lob für Verbesserung, nicht nur für die Besten.
     - name: TE 6
+      datum: 2026-12-16
       tag: Freitag
       dauer: 120
       titel: 3:3 mit Aufschlag und Annahme
@@ -2419,6 +2733,7 @@ monate:
   - name: Woche 4
     einheiten:
     - name: TE 7
+      datum: 2026-12-18
       dauer: 90
       titel: 'Check-Woche: Aufschlag & Annahme'
       schwerpunkt:
@@ -2503,6 +2818,7 @@ monate:
 
           **Trainer-Details:** Rekorde und Aufsteiger kurz notieren. Lob für Verbesserung, nicht nur für die Besten.
     - name: TE 8
+      datum: 2027-01-13
       tag: Freitag
       dauer: 120
       titel: Monatsturnier 3:3
@@ -2584,6 +2900,7 @@ monate:
   - name: Woche 1
     einheiten:
     - name: TE 1
+      datum: 2027-01-15
       dauer: 90
       titel: Schlagwurf und Schlag aus dem Stand
       schwerpunkt:
@@ -2703,6 +3020,7 @@ monate:
 
           **Trainer-Details:** Rekorde und Aufsteiger kurz notieren. Lob für Verbesserung, nicht nur für die Besten.
     - name: TE 2
+      datum: 2027-01-20
       tag: Freitag
       dauer: 120
       titel: Anlauf lernen
@@ -2812,6 +3130,7 @@ monate:
   - name: Woche 2
     einheiten:
     - name: TE 3
+      datum: 2027-01-22
       dauer: 90
       titel: Angriff mit Zuspiel
       schwerpunkt:
@@ -2925,6 +3244,7 @@ monate:
 
           **Trainer-Details:** Rekorde und Aufsteiger kurz notieren. Lob für Verbesserung, nicht nur für die Besten.
     - name: TE 4
+      datum: 2027-01-27
       tag: Freitag
       dauer: 120
       titel: 'Abwehr: Bälle retten'
@@ -3031,6 +3351,7 @@ monate:
   - name: Woche 3
     einheiten:
     - name: TE 5
+      datum: 2027-01-29
       dauer: 90
       titel: Spielen mit allen Elementen
       schwerpunkt:
@@ -3142,6 +3463,7 @@ monate:
 
           **Trainer-Details:** Rekorde und Aufsteiger kurz notieren. Lob für Verbesserung, nicht nur für die Besten.
     - name: TE 6
+      datum: 2027-02-03
       tag: Freitag
       dauer: 120
       titel: Wettkampf-Situationen
@@ -3246,6 +3568,7 @@ monate:
   - name: Woche 4
     einheiten:
     - name: TE 7
+      datum: 2027-02-05
       dauer: 90
       titel: 'Abschluss-Check: alle Basics'
       schwerpunkt:
@@ -3329,6 +3652,7 @@ monate:
 
           **Trainer-Details:** Rekorde und Aufsteiger kurz notieren. Lob für Verbesserung, nicht nur für die Besten.
     - name: TE 8
+      datum: 2027-02-10
       tag: Freitag
       dauer: 120
       titel: Abschlussturnier
