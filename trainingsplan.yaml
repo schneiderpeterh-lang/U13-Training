@@ -2289,8 +2289,611 @@ monate:
           * Gemeinsamer Schlachtruf.
 
           **Trainer-Details:** Mit einem guten Gefühl in den Spieltag gehen. Lob für Mut beim Aufschlag und für Teamgeist, nicht nur für Siege.
-    - name: TE 6
+    - name: Grundlagen Mi
       datum: 2026-12-09
+      tag: Mittwoch
+      dauer: 90
+      titel: 'Grundlagen: Pritschen (und Bagger)'
+      schwerpunkt:
+        kurz: 'Körbchen über der Stirn, Beine strecken'
+        achte_auf: 'Bei jedem Pritschen stehen die Hände schon als Körbchen eine Faust breit über der Stirn, bevor der Ball kommt (Daumen zur Nase, Finger gespreizt). Gespielt wird aus den Beinen: erst Knie beugen, dann in einer Welle strecken. Wer mit den Armen „schubst“, geht zurück zu Fangen und Hochdrücken.'
+        sag_dazu: 'Körbchen hoch, Beine strecken!'
+      uebungen:
+      - icon: 🏃‍♂️
+        phase: Warm-up
+        dauer: 10
+        titel: 'Ballschule: Jeder hat einen Ball'
+        bild: bilder/ballschule.svg
+        inhalt: |-
+          **Ablauf:** Jedes Kind mit eigenem Ball frei in der Halle, auf Pfiff wechselt die Aufgabe alle 45–60 Sekunden.
+
+          * Laufen und Ball beidhändig prellen, auf Pfiff tiefe Grundstellung, Ball dabei weiterprellen.
+          * Ball hochwerfen, darunterlaufen und **über der Stirn** im Körbchen fangen.
+          * Ball hochwerfen, auf „Brett!“ unter den Ball laufen und ihn vom Brett einmal hochspringen lassen, dann fangen.
+          * Zum Schluss: 20x sich selbst hochpritschen, 20x hochbaggern.
+
+          **Trainer-Details:** Diese Woche geht es nur um Pritschen und Baggern. Schon im Aufwärmen jeden Ball mit Körbchen oder Brett annehmen.
+        varianten:
+          6-8: Trainer macht mit und gibt Tempo vor.
+          9-12: Zwei Kinder dürfen abwechselnd eine Aufgabe ansagen.
+      - icon: ✋
+        phase: Handhaltung
+        dauer: 10
+        titel: 'Körbchen-Check: Fenster, Handabdruck, Freeze'
+        bild: bilder/handhaltung-merkbild.svg
+        inhalt: |-
+          **Ablauf:** Paare mit einem Ball. Ein Kind übt, der Partner prüft die 3 Merkpunkte. Nach jeder Aufgabe tauschen.
+
+          * **Fenster:** Daumen und Zeigefinger bilden ein Dreieck, durch das Fenster den Partner anschauen, Hände eine Faust breit vor und über die Stirn.
+          * **Handabdruck:** Hände mit gespreizten Fingern von oben auf den Ball legen, in dieser Form aufheben und über die Stirn führen.
+          * **Fallen lassen:** Ball mit gestreckten Armen über den Kopf halten, loslassen und leise im Körbchen fangen.
+          * **Freeze:** Partner wirft hoch zu, Kind fängt im Körbchen und friert ein. Der Partner prüft und gibt einen Punkt, wenn alles stimmt.
+          * 🟢 Softball oder Luftballon.
+          * 🔵 Ball aus 1 m Höhe zugeworfen, fangen und 3 Sekunden halten.
+          * 🔴 Ball fangen und sofort ganz kurz zurückdrücken (nur Finger und Handgelenke).
+
+          **Trainer-Details:** **Die 3 Merkpunkte (Körbchen):** 1. Daumen zeigen zur Nase, nicht nach vorn. 2. Finger weit gespreizt, nur die Finger berühren den Ball. 3. Hände eine Faust breit über und vor der Stirn, Ellbogen schräg nach außen. Seit Monat 1 schleichen sich Fehler ein, deshalb heute bewusst noch einmal ganz von vorn.
+        varianten:
+          6-8: Trainer korrigiert jedes Kind einzeln mit den Händen am Ball.
+          9-12: Zwei Paare bilden eine Gruppe, ein Paar übt, das andere prüft mit.
+      - icon: 🧱
+        phase: Basics
+        dauer: 10
+        titel: Pritschen aus den Beinen
+        bild: bilder/pritschen-beine.svg
+        inhalt: |-
+          **Ablauf:** Jedes Kind mit eigenem Ball. Drei Aufgaben, Trainer zählt laut mit.
+
+          * **Hocke und hoch (3 Min):** Ball im Körbchen über der Stirn, tief in die Knie. Beine strecken und den Ball senkrecht hochdrücken, wieder fangen.
+          * **Höhen-Treppe (4 Min):** Pritschen allein. Trainer ruft „1!“, „2!“ oder „3!“ für 1 m, 2 m oder 3 m Ballhöhe. Höher wird es durch mehr Beine, nicht durch mehr Arme.
+          * **Wand (3 Min):** Rechter Fuß eine halbe Fußlänge vor. 10 Pässe gegen die Wand aus 3 m, jeder Pass mit Strecken bis auf die Zehenspitzen.
+          * 🟢 Bei jeder Aufgabe fangen und aus dem Körbchen hochdrücken, Treppe nur 1 m und 2 m.
+          * 🔵 Durchgehend pritschen. Ziel: 3 Treppen-Runden ohne Fehler.
+          * 🔴 Wand aus 4 m, oder abwechselnd tiefer und hoher Ball.
+
+          **Trainer-Details:** Beine, Rumpf und Arme strecken in einer Welle. Gute Pritscher landen nach dem Pass auf den Zehenspitzen.
+        varianten:
+          6-8: Alle gleichzeitig, Trainer macht die Höhen-Treppe vor und zählt.
+          9-12: Zwei Gruppen, eine an der Wand, eine frei in der Halle, nach 5 Minuten wechseln.
+      - icon: 🎯
+        phase: Technik I
+        dauer: 15
+        titel: 'Pritschen im Paar: Werfen – Pritschen – Rekord'
+        bild: bilder/pritschen-paar.svg
+        inhalt: |-
+          **Ablauf:** Paare, 3–4 m Abstand, ein Ball pro Paar.
+
+          * **Werfen – Pritschen (5 Min):** A wirft hoch zu B, B pritscht zurück, A fängt. Nach 10 Bällen tauschen.
+          * **Pritschen – Fangen – Pritschen (5 Min):** B pritscht zu A, A fängt im Körbchen und pritscht aus dem Körbchen zurück.
+          * **Rekord (5 Min):** Durchgehend pritschen, Kontakte zählen. Jedes Paar versucht, seinen Rekord aus Monat 1 zu schlagen.
+          * 🟢 Abstand 2–3 m, Fangen erlaubt.
+          * 🔵 Abstand 4 m, Rekord ohne Fangen.
+          * 🔴 Abstand 5 m, nach jedem Pass einmal in die Hocke.
+
+          **Trainer-Details:** Unter den Ball laufen, dann stoppen, dann spielen. Wer den Ball vor dem Gesicht spielt, ist zu spät. Rekorde für den Abschluss merken.
+        varianten:
+          6-8: Alle gleichzeitig in Paaren, Trainer wirft bei Bedarf selbst einem Paar zu.
+          9-12: Paare an Wand, Netz und Hallenmitte verteilen. Bei Ballmangel 3er-Gruppen mit fliegendem Wechsel nach 10 Kontakten.
+      - icon: 🧱
+        phase: Basics Bagger
+        dauer: 10
+        titel: 'Brett-Polizei: Hände, Arme, Beine'
+        bild: bilder/bagger-merkbild.svg
+        inhalt: |-
+          **Ablauf:** Paare mit einem Ball. Ein Kind übt, der Partner ist die „Brett-Polizei“ und prüft die 3 Merkpunkte. Für jede saubere Ausführung gibt es einen Punkt. Nach jeder Aufgabe tauschen.
+
+          * **Brett in 1 Sekunde:** Locker laufen, auf „Brett!“ sofort stehen, Knie beugen, Brett zeigen.
+          * **Treffpunkt:** Polizei lässt den Ball aus 30 cm auf das Brett fallen. Er trifft eine Handbreit über den Handgelenken und springt senkrecht zurück.
+          * **Brett-Schieber:** Polizei hält den Ball vor dem Bauch fest. Das Kind schiebt mit dem Brett nur durch Strecken der Beine.
+          * 🟢 Softball, Treffpunkt aus 30 cm.
+          * 🔵 Treffpunkt aus 60 cm, Ball springt zur Polizei zurück.
+          * 🔴 Treffpunkt aus 1 m, danach 5 Bagger allein ohne Fehler.
+
+          **Trainer-Details:** **Die 3 Merkpunkte (Brett):** 1. Hand in Hand legen, Daumen liegen parallel nebeneinander. 2. Arme gestreckt, Ellbogen zusammen, so wird das Brett flach. 3. Knie gebeugt, Ball vor dem Körper treffen, gespielt wird aus den Beinen, nicht aus den Armen.
+        varianten:
+          6-8: Trainer geht von Paar zu Paar und ist bei einer Aufgabe selbst die Polizei.
+          9-12: Zwei Paare bilden eine Gruppe, ein Paar übt, das andere prüft mit.
+      - icon: 🎯
+        phase: Technik II
+        dauer: 15
+        titel: Wechselspiel Pritsche/Bagger
+        bild: bilder/wechselspiel.svg
+        inhalt: |-
+          **Ablauf:** Paare, 4 m Abstand. A spielt abwechselnd hoch (Pritschball) und kurz oder tief (Baggerball). Nach 10 Bällen tauschen.
+
+          * Hoher Ball: unter den Ball laufen, Körbchen über der Stirn, pritschen.
+          * Tiefer Ball: Brett bauen, Knie runter, baggern.
+          * 🟢 A wirft, B entscheidet: hoch = Pritsche, tief = Bagger, A fängt.
+          * 🔵 A pritscht und baggert, B spielt zurück.
+          * 🔴 Durchgehend ohne Fangen, Ziel 20 in Folge.
+
+          **Trainer-Details:** Entscheidung früh treffen. Häufiger Fehler: Ein Pritschball wird gebaggert, weil die Beine zu spät kommen. Dann laut „Laufen!“ rufen.
+        varianten:
+          6-8: Alle gleichzeitig in Paaren, Trainer wirft bei Bedarf selbst einem Paar zu.
+          9-12: Paare an Wand, Netz und Hallenmitte verteilen. Bei Ballmangel 3er-Gruppen mit fliegendem Wechsel nach 10 Kontakten.
+      - icon: 🏆
+        phase: Abschlussspiel
+        dauer: 15
+        titel: 'Kooperativ-Rekord über die Leine: Paar und Paar'
+        bild: bilder/2v2-kooperativ.svg
+        inhalt: |-
+          **Ablauf:** Zwei Paare an einer Leine oder am Netz, ein Ball. Beide Paare spielen miteinander, nicht gegeneinander.
+
+          * Jedes Paar spielt den Ball zweimal (Annahme, Pass zum Partner), dann über die Leine.
+          * Gezählt werden die Bälle über die Leine ohne Fehler. Rekord ansagen, dann neu starten.
+          * Nach 7 Minuten neue Paare.
+          * 🟢 Der erste Ball darf gefangen und aus dem Körbchen gepritscht werden.
+          * 🔵 Kein Fangen, Ball über die Leine immer mit Pritsche.
+          * 🔴 Erster Kontakt Bagger, zweiter Kontakt Pritsche, Pflicht.
+
+          **Trainer-Details:** Kein Aufschlag, gestartet wird mit einem Einwurf. So bleibt der Fokus auf sauberen Pritschen und Baggern. Lob für ruhige, hohe Bälle, nicht für harte.
+        varianten:
+          6-8: Zwei Felder mit je zwei Paaren; bei ungerader Zahl spielt ein Dreier wie ein Paar.
+          9-12: Drei Felder quer zur Halle, Paare rotieren nach jeder Runde ein Feld weiter.
+      - icon: 🧘
+        phase: Abschluss
+        dauer: 5
+        titel: Pritsch-Rekord
+        inhalt: |-
+          **Ablauf:** Kurz im Kreis sitzen.
+
+          * Jedes Paar nennt seinen Pritsch-Rekord von heute.
+          * Jedes Kind zeigt einmal das Körbchen, alle prüfen mit.
+
+          **Trainer-Details:** Rekorde notieren, am Freitag wird der Bagger-Rekord ergänzt.
+    - name: Grundlagen Fr
+      datum: 2026-12-11
+      tag: Freitag
+      dauer: 120
+      titel: 'Grundlagen: Baggern (und Pritschen)'
+      schwerpunkt:
+        kurz: 'Brett ruhig, die Beine spielen'
+        achte_auf: 'Beim Baggern bleibt das Brett ruhig und gestreckt, Ellbogen zusammen. Die Kinder laufen zuerst unter den Ball, stoppen und spielen dann aus den Beinen. Kein Ausholen und kein Hochreißen der Arme über die Schulter.'
+        sag_dazu: 'Knie runter, nicht die Arme!'
+      uebungen:
+      - icon: 🏃‍♂️
+        phase: Warm-up
+        dauer: 15
+        titel: Brett-Fangen
+        bild: bilder/brett-fangen.svg
+        inhalt: |-
+          **Ablauf:** Fangspiel in einem Volleyballfeld, 2 Fänger mit Leibchen. Ein paar Bälle liegen am Rand.
+
+          * Wer gefangen wird, friert sofort in der Annahme-Stellung ein: Füße schulterbreit, Knie gebeugt, Brett vor dem Körper.
+          * **Befreien:** Ein Retter holt einen Ball vom Rand und lässt ihn aus Kopfhöhe auf das Brett fallen. Springt der Ball hoch und der Eingefrorene fängt ihn, ist er frei.
+          * Ein Eingefrorener mit krummen Armen oder geraden Beinen darf nicht befreit werden. Die Retter kontrollieren das.
+          * Alle 2 Minuten neue Fänger. Danach 3 Minuten Mobilisation: Armkreisen, Ausfallschritte, Sidesteps mit Bodenberührung.
+          * Zum Schluss jedes Kind mit Ball: 20x hochbaggern.
+
+          **Trainer-Details:** Der Trainer prüft im Vorbeigehen die stehenden Bretter. Lob für schnelle, saubere Bretter.
+      - icon: 🧱
+        phase: Basics
+        dauer: 10
+        titel: 'Tiefer Bagger: Knie runter, nicht die Arme'
+        bild: bilder/bagger-tief.svg
+        inhalt: |-
+          **Ablauf:** Paare, 3 m Abstand. 10 Würfe, dann wechseln.
+
+          * **Ohne Ball (2 Min):** Ausfallschritt nach vorn, Po tief, Brett flach knapp über dem Boden. 5x links, 5x rechts.
+          * **Ball vom Boden:** Ball liegt vor B. B schiebt das Brett im Ausfallschritt unter den Ball und hebt ihn aus den Beinen hoch zum Partner.
+          * **Geworfene tiefe Bälle:** A wirft flach auf die Knie von B, B baggert zurück.
+          * 🟢 Ball wird gerollt, B stoppt ihn mit dem Brett und spielt ihn hoch.
+          * 🔵 Flacher Wurf auf die Knie.
+          * 🔴 A wirft 1–2 Schritte vor B. Ziel: 7 von 10 fangbar.
+
+          **Trainer-Details:** **Die 3 Merkpunkte (Brett):** 1. Hand in Hand legen, Daumen liegen parallel nebeneinander. 2. Arme gestreckt, Ellbogen zusammen, so wird das Brett flach. 3. Knie gebeugt, Ball vor dem Körper treffen, gespielt wird aus den Beinen, nicht aus den Armen.
+        varianten:
+          6-8: Alle gleichzeitig in Paaren, Trainer wirft bei Bedarf selbst einem Paar zu.
+          9-12: Paare an Wand, Netz und Hallenmitte verteilen. Bei Ballmangel 3er-Gruppen mit fliegendem Wechsel nach 10 Kontakten.
+      - icon: 🎯
+        phase: Technik I
+        dauer: 15
+        titel: 'Bagger-Beinarbeit: laufen, stoppen, spielen'
+        bild: bilder/bagger-beinarbeit.svg
+        inhalt: |-
+          **Ablauf:** Paare. A wirft den Ball 1–3 Schritte neben, vor oder hinter B. B läuft hin, stoppt in der Grundstellung und baggert zurück zu A. 10 Würfe, dann tauschen.
+
+          * Erst laufen, dann das Brett bauen. Wer mit ausgestrecktem Brett läuft, ist zu langsam.
+          * Beim Spielen stehen beide Füße fest, der Bauchnabel zeigt zu A.
+          * 🟢 Nur 1 Schritt zur Seite, A fängt jeden Ball.
+          * 🔵 2 Schritte in alle Richtungen.
+          * 🔴 3 Schritte, A baggert statt zu werfen. Ziel: 8 von 10 fangbar.
+
+          **Trainer-Details:** Kurze, schnelle Schritte (Sidestep), kein Hinterherstrecken der Arme. Ein Ball, den man nur mit einem Arm erreicht, ist ein Zeichen für zu späte Beine.
+        varianten:
+          6-8: Alle gleichzeitig in Paaren, Trainer wirft bei Bedarf selbst einem Paar zu.
+          9-12: Paare an Wand, Netz und Hallenmitte verteilen. Bei Ballmangel 3er-Gruppen mit fliegendem Wechsel nach 10 Kontakten.
+      - icon: 🎯
+        phase: Technik II
+        dauer: 15
+        titel: 'Brett kippen: Schultern zum Ziel'
+        bild: bilder/bagger-kippen.svg
+        inhalt: |-
+          **Ablauf:** 3er-Gruppen im rechten Winkel. A wirft von der Seite zu B, B baggert nach vorn zu C. C fängt. Nach 8 Würfen Rollen tauschen, danach A auf die andere Seite.
+
+          * Vor dem Ball dreht B die Schultern zu C. Das Brett zeigt zu C, nicht zum Werfer.
+          * Bei Bällen von rechts: rechte Schulter etwas tiefer, das Brett kippt zum Ziel. Von links umgekehrt.
+          * 🟢 A wirft auf den Bauch von B, kleiner Winkel.
+          * 🔵 Voller rechter Winkel, C soll ohne Schritt fangen können.
+          * 🔴 A wirft 1 Schritt neben B. Ziel: 6 von 8 bei C.
+
+          **Trainer-Details:** Der Ball fliegt dahin, wohin das Brett zeigt. Blick zum Ball, Bauchnabel zum Ziel.
+        varianten:
+          6-8: Zwei 3er-Gruppen plus ein Paar; das Paar spielt die gleiche Aufgabe ohne Mittelmann.
+          9-12: Drei bis vier 3er-Gruppen gleichzeitig, jede mit eigenem Ball.
+      - icon: 🎯
+        phase: Technik III
+        dauer: 15
+        titel: 'Pritschen zum Ziel: erst drehen, dann spielen'
+        bild: bilder/pritschen-drehen.svg
+        inhalt: |-
+          **Ablauf:** 4er-Gruppen. A wirft hoch zu B in der Mitte. Links und rechts von B steht je ein Fänger C. Wenn der Ball oben ist, ruft A „Links!“ oder „Rechts!“. B dreht sich unter dem Ball zum genannten C und pritscht zu ihm. Nach 8 Bällen rotieren.
+
+          * Gesicht und Bauchnabel zeigen beim Pass zum Ziel. Erst drehen, dann spielen.
+          * 🟢 A ruft schon vor dem Wurf, B darf fangen, drehen und aus dem Körbchen pritschen.
+          * 🔵 Ruf, wenn der Ball oben ist. C fängt ohne Schritt.
+          * 🔴 Ruf erst kurz vor dem Kontakt, oder A baggert statt zu werfen.
+
+          **Trainer-Details:** Körbchen über der Stirn wie am Mittwoch. Kurze, schnelle Schritte unter den Ball, die Füße zeigen zum Ziel.
+        varianten:
+          6-8: Eine 4er-Gruppe plus eine 3er-Gruppe; dort gibt es nur ein Ziel, das die Seite wechselt.
+          9-12: Drei 4er-Gruppen gleichzeitig, Fänger wechseln nach jedem Durchgang ins Werfen.
+      - icon: 🎯
+        phase: Technik IV
+        dauer: 15
+        titel: 'Dauer-Dreieck: Bagger – Pritsche – Pritsche'
+        bild: bilder/dreieck-bpf.svg
+        inhalt: |-
+          **Ablauf:** 3er-Gruppen im Dreieck, 3–4 m Abstand. A wirft zu B, B baggert zu C, C pritscht zu A. Nach 8 Bällen Positionen im Uhrzeigersinn wechseln.
+
+          * Der erste Kontakt ist immer ein Bagger, der zweite eine Pritsche, wie im Spiel.
+          * Kontakte ohne Fehler zählen, Gruppenrekord ansagen.
+          * 🟢 A fängt den Ball und wirft neu, jede Station darf einmal fangen.
+          * 🔵 A pritscht den Ball weiter zu B, Dreieck läuft ohne Fangen.
+          * 🔴 Dreieck läuft durchgehend, Ziel 15 Kontakte in Folge.
+
+          **Trainer-Details:** Ruhige, hohe Bälle. Der Bagger muss so hoch kommen, dass C pritschen kann. Sonst wieder mit Fangen starten.
+        varianten:
+          6-8: Zwei 3er-Gruppen plus ein Paar; das Paar spielt Bagger – Pritsche im Wechsel.
+          9-12: Drei bis vier 3er-Gruppen gleichzeitig, jede mit eigenem Ball.
+      - icon: 🧠
+        phase: Spielform
+        dauer: 15
+        titel: '2:2 mit Pflichtpass: erst Bagger, dann Pritsche'
+        bild: bilder/2v2-pflichtpass.svg
+        inhalt: |-
+          **Ablauf:** 2:2 auf Kleinfeldern. Start mit Einwurf statt Aufschlag.
+
+          * Jedes Team spielt den Ball zweimal: der erste Kontakt ist ein Bagger, der zweite eine Pritsche über das Netz.
+          * Punkt nur, wenn beide Kontakte gespielt wurden.
+          * 🟢 Der erste Ball darf gefangen und aus dem Körbchen gepritscht werden.
+          * 🔵 Kein Fangen.
+          * 🔴 Drei Kontakte Pflicht: Bagger – Pritsche – Pritsche.
+
+          **Trainer-Details:** Lob für jeden Ballwechsel mit sauberem Bagger und Pritsche, nicht für den Punkt.
+        varianten:
+          6-8: 2–3 Kleinfelder; wer gerade frei ist, zählt Punkte oder spielt Ballholer und wechselt nach jedem Spiel ein.
+          9-12: 4–5 Kleinfelder quer zur Halle (Leinen/Langbänke). Kein Kind wartet länger als ein Spiel.
+      - icon: 🏆
+        phase: Abschlussspiel
+        dauer: 15
+        titel: 'Kaiserturnier 2:2: nur Bagger und Pritsche'
+        bild: bilder/kaiser-2v2.svg
+        inhalt: |-
+          **Ablauf:** Mehrere Kleinfelder nebeneinander (2:2). Feld 1 = Kaiserfeld, letztes Feld = Einsteigerfeld. Runden à 3 Minuten, Start mit Einwurf.
+
+          * Gewinner rutscht ein Feld hoch, Verlierer ein Feld runter.
+          * Ball über das Netz nur mit Pritsche oder Bagger, kein Schlag.
+          * Im Einsteigerfeld darf ein Ball pro Ballwechsel gefangen werden.
+          * Kaiserfeld: zwei Kontakte Pflicht.
+
+          **Trainer-Details:** Viele kurze Spiele, viele Kontakte. Auch im Spiel auf Körbchen und Brett achten.
+        varianten:
+          6-8: 2–3 Kleinfelder; wer gerade frei ist, zählt Punkte und wechselt nach jeder Runde ein.
+          9-12: 4–5 Kleinfelder quer zur Halle. Kein Kind wartet länger als eine Runde.
+      - icon: 🧘
+        phase: Abschluss
+        dauer: 5
+        titel: Grundlagen-Rekord
+        inhalt: |-
+          **Ablauf:** Kurz im Kreis sitzen.
+
+          * Jedes Kind nennt seinen besten Rekord der Woche (Pritschen oder Baggern).
+          * Jedes Kind zeigt einmal Brett und Körbchen, die anderen prüfen die Merkpunkte.
+
+          **Trainer-Details:** Rekorde zu denen vom Mittwoch notieren. Lob für Verbesserung, nicht nur für die Besten.
+    - name: Spieltraining Mi
+      datum: 2026-12-16
+      tag: Mittwoch
+      dauer: 90
+      titel: 'Kein Geschenk! Freibälle schwierig rüberspielen'
+      schwerpunkt:
+        kurz: 'Erst rüberschauen, dann in die Lücke'
+        achte_auf: 'Wenn der dritte Ball nicht geschlagen werden kann, schaut das Kind vor dem Spielen kurz über das Netz: Wo steht keiner? Der Ball geht hoch und lang an die Grundlinie, an die Seitenlinie oder zwischen zwei Gegner. Flach und direkt in die Arme des Gegners ist ein Geschenk.'
+        sag_dazu: 'Schau rüber, spiel in die Lücke!'
+      uebungen:
+      - icon: 🏃‍♂️
+        phase: Warm-up
+        dauer: 10
+        titel: 'Zonenfangen: Lang, Linie, Lücke'
+        bild: bilder/zonenfangen.svg
+        inhalt: |-
+          **Ablauf:** Fangspiel in einem Volleyballfeld, 2 Fänger mit Leibchen.
+
+          * Der Trainer ruft zwischendurch eine Zone: „Lang!“ (alle zur Grundlinie), „Linie!“ (alle an eine Seitenlinie), „Kurz!“ (alle ans Netz). Wer zuletzt ankommt, wird Fänger.
+          * Nach 2 Minuten neue Fänger.
+          * Zum Schluss jedes Kind mit Ball: 15x sich selbst hochpritschen, dann 5x hoch und weit nach vorn pritschen und hinterherlaufen.
+
+          **Trainer-Details:** Ganz nebenbei lernen die Kinder die Wörter, die heute im Spiel gerufen werden: lang, Linie, kurz, Lücke.
+      - icon: 🎯
+        phase: Einspielen
+        dauer: 10
+        titel: 'Einspielen im Paar: Partner zeigt das Ziel'
+        bild: bilder/paare-halle.svg
+        inhalt: |-
+          **Ablauf:** Paare, 4–6 m Abstand, ein Ball pro Paar.
+
+          * 3 Minuten Pritschen, 3 Minuten Baggern frei.
+          * Dann 4 Minuten: Bevor der Ball zurückkommt, macht der Partner einen Schritt nach links, rechts oder zurück. Der Spieler spielt genau dorthin, wo der Partner jetzt steht.
+          * 🟢 Ball nach dem Fangen zurückwerfen ist erlaubt.
+          * 🔵 Ohne Fangen.
+          * 🔴 Der Partner zeigt mit der Hand auf einen Punkt 2 m neben sich, dorthin wird gespielt.
+
+          **Trainer-Details:** Die Kinder sollen den Partner anschauen, bevor sie spielen. Genau das brauchen wir gleich über dem Netz.
+        varianten:
+          6-8: Alle gleichzeitig in Paaren, Trainer spielt bei ungerader Zahl mit.
+          9-12: Paare an Wand, Netz und Hallenmitte verteilen. Bei Ballmangel 3er-Gruppen mit fliegendem Wechsel nach 10 Kontakten.
+      - icon: 🧠
+        phase: Technik
+        dauer: 15
+        titel: Zielpritschen über das Netz
+        bild: bilder/freiball-ziel.svg
+        inhalt: |-
+          **Ablauf:** Kurz alle ans Netz, Merkbild zeigen (2 Min): Wohin mit einem Ball, den man nicht schlagen kann? Lang, an die Linie, in die Lücke. Nicht flach zum Gegner.
+
+          Dann auf jeder Netzseite: Ein Werfer (W) steht nah am Netz und wirft hoch zu. Das Kind (A) pritscht den Ball hoch und lang über das Netz in eine Zone. Auf der anderen Seite fängt ein Kind und rollt zurück.
+
+          * Zonen mit Hütchen oder Klebeband: Mitte = 0 Punkte, Seitenlinie = 2, lang (letzte 2 m vor der Grundlinie) = 3, Reifen in der Ecke = 4.
+          * Jedes Kind 5 Pässe, dann Punkte zählen, Rollen tauschen. Wer schafft zusammen die meisten Punkte?
+          * 🟢 Werfer wirft direkt auf die Stirn. Aus 2 m Abstand zum Netz.
+          * 🔵 Werfer wirft 1 Schritt neben das Kind, es muss erst hinlaufen.
+          * 🔴 Ball kommt als Pritsche vom Zuspieler, das Kind sagt die Zone vorher an.
+
+          **Trainer-Details:** Der Ball fliegt nur lang, wenn er aus den Beinen gespielt wird und das Kind sich zum Ziel dreht (Bauchnabel zum Ziel). Hoch spielen ist wichtiger als schnell. Lieber einmal zu lang (Aus) als ins Netz oder dem Gegner in die Arme.
+        varianten:
+          6-8: Ein Netz, eine Seite spielt, die andere fängt. Nach jeder Runde tauschen.
+          9-12: Zwei Felder oder beide Netzhälften nutzen, je 3 Kinder pro Station (Werfer, Spieler, Fänger).
+      - icon: 🧠
+        phase: Spielform
+        dauer: 15
+        titel: 'Lücke finden: erst rüberschauen'
+        bild: bilder/luecke-finden.svg
+        inhalt: |-
+          **Ablauf:** Auf einer Seite A und ein Zuspieler (Z), auf der anderen Seite zwei Verteidiger (B).
+
+          * A spielt den Ball zu Z, Z spielt hoch zurück zu A.
+          * Sobald Z den Ball berührt, verschieben sich die Verteidiger: Sie laufen zusammen, nach hinten oder einer geht ans Netz.
+          * A schaut über das Netz, ruft die Lücke („Lücke!“, „Lang!“ oder „Linie!“) und spielt mit Pritsche oder Bagger dorthin.
+          * Ball fällt bei den B auf den Boden oder sie müssen fangen statt kontrolliert spielen: 1 Punkt für A. Nach 5 Bällen Rollen tauschen.
+          * 🟢 Z wirft statt zu pritschen. Die Verteidiger bewegen sich langsam.
+          * 🔵 Wie beschrieben.
+          * 🔴 Die Verteidiger dürfen den Ball annehmen und zurückspielen. Weiter mit 2:2.
+
+          **Trainer-Details:** Das Wichtigste ist der Blick über das Netz, bevor gespielt wird. Wer ohne Hinschauen spielt, bekommt keinen Punkt, auch wenn der Ball fällt. Loben, wenn ein Kind richtig ruft.
+        varianten:
+          6-8: Zwei Gruppen à 4 (A, Z, B, B). Mit 6 Kindern zwei Gruppen à 3 mit einem Verteidiger.
+          9-12: Zwei Felder, je 4–5 Kinder. Das fünfte Kind wartet als nächster A und holt Bälle.
+      - icon: 🧠
+        phase: Spielform
+        dauer: 10
+        titel: 1:1 Kurz-Lang-Duell
+        bild: bilder/kurz-lang-duell.svg
+        inhalt: |-
+          **Ablauf:** 1:1 auf schmalen, langen Feldern (3 m breit, 4,5 m lang pro Seite). Gespielt wird mit 2 Kontakten (Selbstpass, dann rüber).
+
+          * Ziel: den Gegner laufen lassen. Abwechselnd lang an die Grundlinie und kurz hinter das Netz spielen.
+          * Punkt, wenn der Ball auf den Boden fällt oder der Gegner ihn nicht mehr zurückspielen kann.
+          * Spiele bis 5, dann ein Feld weiter (Gewinner nach links, Verlierer nach rechts).
+          * 🟢 Erster Kontakt darf gefangen werden.
+          * 🔵 Ohne Fangen.
+          * 🔴 Nur 1 Kontakt pro Seite.
+
+          **Trainer-Details:** Lang muss hoch gespielt werden, sonst landet der Ball im Aus. Kurz heißt: knapp hinter das Netz, aber nicht ins Netz.
+        varianten:
+          6-8: 3–4 schmale Felder entlang des Netzes oder einer Leine.
+          9-12: 5–6 schmale Felder entlang Netz und Leinen. Bei ungerader Zahl spielt ein Kind mit dem Trainer.
+      - icon: 🏆
+        phase: Abschlussspiel
+        dauer: 25
+        titel: '3:3 Kein Geschenk!'
+        bild: bilder/3v3-kein-geschenk.svg
+        inhalt: |-
+          **Ablauf:** 3:3 (oder die Spielform vom Spieltag) auf Kleinfeldern. Grüne Zonen mit Hütchen markieren: die letzten 1,5 m vor der Grundlinie und 1 m an den Seitenlinien.
+
+          * Kein Schlag! Der dritte Ball wird gepritscht oder gebaggert.
+          * Ball landet in der grünen Zone oder fällt in eine Lücke: 2 Punkte. Sonst 1 Punkt.
+          * Spielt ein Team den Ball flach direkt in die Arme eines Gegners, ruft der Trainer „Geschenk!“. Das Team muss den nächsten Aufschlag dem Gegner geben.
+          * Spiele bis 10 Punkte, dann Gegner wechseln.
+          * 🟢 Einsteigerfeld: Die Annahme darf gefangen werden.
+          * 🔵 Mittlere Felder: Kein Fangen.
+          * 🔴 Ab der zweiten Runde ist ein Schlag erlaubt, wenn der Ball gut am Netz ist. Sonst gilt „Kein Geschenk“.
+
+          **Trainer-Details:** Das ist die Spielsituation vom letzten Spieltag. Nach jedem Spiel kurz fragen: Wohin habt ihr gespielt, wo hatte der Gegner Probleme? Am Ende jedes Team eine Lieblingszone wählen lassen.
+        varianten:
+          6-8: 2:2 auf zwei Kleinfeldern, Zonen genauso. Bei 7 Kindern wechselt ein Kind nach jedem Spiel ein.
+          9-12: Drei Felder 3:3 quer zur Halle, wer frei ist, zählt Punkte und ruft „Geschenk!“.
+      - icon: 🧘
+        phase: Abschluss
+        dauer: 5
+        titel: 'Kreis: Meine Lieblingszone'
+        inhalt: |-
+          **Ablauf:** Alle im Kreis.
+
+          * Jedes Kind sagt, wohin es einen Freiball am liebsten spielt (lang, Linie, Lücke) und warum.
+          * Gemeinsamer Ruf: „Kein Geschenk!“
+
+          **Trainer-Details:** Am Freitag wird dasselbe im Spiel mit Aufschlag und Wettkampfregeln geübt.
+    - name: Spieltraining Fr
+      datum: 2026-12-18
+      tag: Freitag
+      dauer: 120
+      titel: 'Spieltag-Generalprobe: lang oder Lücke'
+      schwerpunkt:
+        kurz: 'Kein Geschenk! Lang oder Lücke'
+        achte_auf: 'Jeder dritte Ball, der nicht geschlagen wird, geht hoch und lang, an die Linie oder in eine Lücke, nie flach zum Gegner. Vor dem Spielen kurz über das Netz schauen. Beim Aufschlag gilt weiter: erst sicher, dann in eine Zone zielen.'
+        sag_dazu: 'Lang oder Lücke!'
+      uebungen:
+      - icon: 🏃‍♂️
+        phase: Warm-up
+        dauer: 10
+        titel: Lieblings-Fangspiel mit Ball
+        bild: bilder/lieblings-fangspiel.svg
+        inhalt: |-
+          **Ablauf:** Fangspiel in einem Volleyballfeld, 2 Fänger mit Leibchen. Die Kinder wählen eines der Fangspiele aus den letzten Wochen.
+
+          * Alle, die nicht fangen, prellen dabei einen Ball. Wer den Ball verliert, ist auch gefangen.
+          * Nach 2 Minuten neue Fänger.
+          * Zum Schluss jedes Kind mit Ball: 15x hochpritschen, 15x hochbaggern.
+
+          **Trainer-Details:** Kurz halten, heute wird viel gespielt.
+      - icon: 🎯
+        phase: Einspielen
+        dauer: 10
+        titel: Einspielen wie am Spieltag (die Kinder führen)
+        bild: bilder/paare-halle.svg
+        inhalt: |-
+          **Ablauf:** Derselbe Ablauf wie beim Einspielen am Spieltag. Die Kinder starten und wechseln selbst:
+
+          * 3 Minuten Pritschen, 3 Minuten Baggern, 2 Minuten im Wechsel.
+          * 2 Minuten Aufschläge über das Netz zum Partner, mit Ritual (prellen, atmen, Ziel).
+
+          **Trainer-Details:** Nur eingreifen, wenn ein Paar nicht weiterweiß. So läuft es am Wochenende auch.
+        varianten:
+          6-8: Alle gleichzeitig in Paaren, Trainer spielt bei ungerader Zahl mit.
+          9-12: Paare an Wand, Netz und Hallenmitte verteilen. Bei Ballmangel 3er-Gruppen mit fliegendem Wechsel nach 10 Kontakten.
+      - icon: 🧠
+        phase: Technik
+        dauer: 10
+        titel: 'Zielpritschen über das Netz: Rekordrunde'
+        bild: bilder/freiball-merkbild.svg
+        inhalt: |-
+          **Ablauf:** Aufbau wie am Mittwoch (Werfer, Spieler, Fänger, Zonen: Linie 2, lang 3, Ecke 4, Mitte 0). Zuerst das Merkbild kurz wiederholen: lang, Linie, Lücke, kein Geschenk.
+
+          * Jedes Kind 5 Pässe. Das Team versucht, den Punkte-Rekord vom Mittwoch zu knacken.
+          * 🟢 Ball wird direkt zugeworfen.
+          * 🔵 Ball kommt mit einer Pritsche vom Zuspieler.
+          * 🔴 Ball kommt mit einer Pritsche vom Zuspieler, das Kind läuft erst hin und sagt die Zone vorher an.
+
+          **Trainer-Details:** Hoch und lang ist sicherer als flach und hart. Kinder, die oft ins Netz spielen: einen Schritt weiter weg vom Netz und Ball höher.
+        varianten:
+          6-8: Ein Netz, eine Seite spielt, die andere fängt. Nach jeder Runde tauschen.
+          9-12: Zwei Felder oder beide Netzhälften nutzen, je 3 Kinder pro Station (Werfer, Spieler, Fänger).
+      - icon: 🎯
+        phase: Aufschlag
+        dauer: 10
+        titel: 'Aufschlag in Zonen: auch der Aufschlag ist kein Geschenk'
+        bild: bilder/aufschlag-zonen.svg
+        inhalt: |-
+          **Ablauf:** Paare oder Gruppen an beiden Grundlinien (Distanz nach Stufe). Zonen im Feld wie beim Zielpritschen.
+
+          * Erst 5 sichere Aufschläge ins Feld. Dann jeder Aufschlag mit Ansage: „Lang!“, „Linie!“ oder auf eine bestimmte Position.
+          * Ins Feld = 1 Punkt, in die angesagte Zone = 2 Punkte, Netz oder Aus = 0.
+          * 🟢 Aufschlag aus 4–5 m.
+          * 🔵 Von der halben Spielfeldlänge.
+          * 🔴 Von der Grundlinie.
+
+          **Trainer-Details:** Sicher vor schwer: Wer zweimal hintereinander daneben schlägt, zielt wieder nur ins Feld. Ritual nicht vergessen: prellen, atmen, Ziel.
+        varianten:
+          6-8: Ein Feld, alle schlagen von einer Seite auf, ein Kind sammelt gegenüber und wechselt nach 2 Minuten.
+          9-12: Ein Volleyballfeld, zwei Teams, bei Ballmangel in zwei Wellen aufschlagen.
+      - icon: 🧠
+        phase: Spielform
+        dauer: 15
+        titel: Dritter Ball auf Ansage
+        bild: bilder/dritter-ball-ansage.svg
+        inhalt: |-
+          **Ablauf:** Ein Team (3 Kinder) auf einer Seite, gegenüber 2–3 Kinder als Gegner. Der Trainer steht am Netz und wirft einen Freiball zum Team.
+
+          * Das Team spielt Annahme, Zuspiel, dritter Ball.
+          * Während des Zuspiels ruft der Trainer die Zone: „Lang!“, „Linie!“ oder „Lücke!“. Der dritte Ball geht dorthin.
+          * Ist das Zuspiel gut am Netz, darf geschlagen werden. Ist es schlecht, ruft das Kind selbst „Lang!“ und spielt den Ball hoch nach hinten.
+          * Die Gegner versuchen, den Ball anzunehmen. Kommt die Annahme nicht kontrolliert zum Partner: 1 Punkt fürs Team. Nach 6 Bällen tauschen.
+          * 🟢 Die Annahme darf gefangen und zugeworfen werden.
+          * 🔵 Wie beschrieben.
+          * 🔴 Die Gegner spielen den Ball fertig, der Ballwechsel läuft weiter.
+
+          **Trainer-Details:** Ab der zweiten Runde ruft der Trainer nicht mehr, das Kind entscheidet selbst nach einem Blick über das Netz. Loben, wenn ein Ball lang statt zum Gegner gespielt wird, auch wenn er knapp ins Aus geht.
+        varianten:
+          6-8: 3 gegen 3, Positionen im Team nach jedem Ball rotieren.
+          9-12: Zwei Felder, auf jedem Feld 3 gegen 2–3. Übrige Kinder holen Bälle und wechseln nach 6 Bällen ein.
+      - icon: 🧠
+        phase: Spielform
+        dauer: 20
+        titel: 'Kaiserturnier 3:3: Kein Geschenk'
+        bild: bilder/kaiser-3v3.svg
+        inhalt: |-
+          **Ablauf:** Kaiserturnier auf mehreren Kleinfeldern, kurze Spiele bis 5 Punkte (oder 4 Minuten). Gewinner rutschen ein Feld hoch, Verlierer eins runter.
+
+          * Jeder Ballwechsel startet mit Aufschlag, wie im Spiel.
+          * Bonus: Ein dritter Ball ohne Schlag, der in der grünen Zone (lang oder Linie) landet oder in einer Lücke den Boden berührt, zählt 2 Punkte.
+          * „Geschenk!“: Ein Ball flach direkt zum Gegner. Wer frei ist, ruft es laut, der Punkt zählt trotzdem normal.
+          * Aufschlag ins Netz oder Aus: 2 Punkte für den Gegner.
+          * 🟢 Einsteigerfeld: Die Annahme darf gefangen werden.
+          * 🔵 Mittlere Felder: Kein Fangen.
+          * 🔴 Kaiserfeld: 3 Kontakte Pflicht.
+
+          **Trainer-Details:** Viele kurze Spiele bedeuten viele dritte Bälle. Wenn am Spieltag 2:2 gespielt wird, dasselbe Turnier als 2:2.
+        varianten:
+          6-8: Bei 6 Kindern ein Feld 3:3, sonst 2:2 auf zwei Feldern. Das Siegerteam bleibt auf dem Kaiserfeld.
+          9-12: Zwei Felder 3:3, übrige Kinder pfeifen und wechseln nach jeder Runde ein.
+      - icon: 🧠
+        phase: Spielform
+        dauer: 15
+        titel: Spielstand-Spiele (enge Satzenden)
+        bild: bilder/4v4-spielstand.svg
+        inhalt: |-
+          **Ablauf:** In der Spielform vom Spieltag (2:2 oder 3:3). Jedes Spiel startet mit einem vorgegebenen Spielstand und geht bis 15:
+
+          * **12:12:** Wer behält die Nerven?
+          * **11:14:** Ein Team liegt zurück und schlägt auf.
+          * **14:14:** Zwei Punkte Vorsprung zum Sieg.
+          * Nach jedem Spiel neue Gegner.
+
+          **Trainer-Details:** Gerade wenn es eng wird, spielen Kinder den Ball gern „sicher“ und einfach rüber. Genau hier gilt: hoch und lang ist sicher und trotzdem schwer für den Gegner.
+        varianten:
+          6-8: 2–3 Kleinfelder; wer gerade frei ist, zählt Punkte oder spielt Ballholer und wechselt nach jedem Spiel ein.
+          9-12: 4–5 Kleinfelder quer zur Halle (Leinen/Langbänke). Kein Kind wartet länger als ein Spiel.
+      - icon: 🏆
+        phase: Abschlussspiel
+        dauer: 25
+        titel: 'Generalprobe: Mini-Spieltag'
+        bild: bilder/3v3-turnier.svg
+        inhalt: |-
+          **Ablauf:** Teams und Spielform wie am Spieltag. Kleines Turnier, jeder gegen jeden, Sätze bis 15 (oder 7 Minuten).
+
+          * Vor dem ersten Spiel: Teamkreis, Schlachtruf, Aufstellung und Aufschlagreihenfolge festlegen.
+          * Gespielt wird nach Wettkampfregeln.
+          * Jedes Team darf pro Satz eine Auszeit nehmen. In der Auszeit sagt jedes Kind einen Satz (z. B. „Wir spielen lang“).
+          * Wer gerade frei ist, pfeift und zählt Bälle, die lang oder in die Lücke gespielt werden.
+
+          **Trainer-Details:** Der Trainer coacht nur in den Auszeiten, so wie am Wochenende. Nach jedem Satz kurz sagen, welches Team mehr „Kein Geschenk“-Bälle gespielt hat.
+        varianten:
+          6-8: Zwei Teams spielen, das dritte Team pfeift und zählt. Nach jedem Satz wechseln.
+          9-12: Zwei Felder gleichzeitig, Turnierplan an die Tafel. Freie Kinder sind Schiedsrichter.
+      - icon: 🧘
+        phase: Abschluss
+        dauer: 5
+        titel: Spieltag-Kreis
+        inhalt: |-
+          **Ablauf:** Alle im Kreis.
+
+          * Jedes Kind sagt seine Lieblingszone für Freibälle und von wo es aufschlägt.
+          * Kurz klären: Wann treffen wir uns, was kommt in die Tasche (Trikot, Trinkflasche, Hallenschuhe, Snack)?
+          * Gemeinsamer Ruf: „Kein Geschenk!“
+
+          **Trainer-Details:** Mit einem guten Gefühl in den Spieltag gehen. Lob für Mut und kluge Bälle, nicht nur für Siege.
+    - name: TE 6
+      datum: 2027-01-13
       tag: Freitag
       dauer: 120
       titel: 3:3 mit Aufschlag und Annahme
@@ -2301,7 +2904,7 @@ monate:
       uebungen:
       - icon: 🏃‍♂️
         phase: Warm-up
-        dauer: 15
+        dauer: 10
         titel: Zonenfangen
         bild: bilder/zonenfangen.svg
         inhalt: |-
@@ -2312,6 +2915,26 @@ monate:
           * Zum Schluss jedes Kind mit Ball: 20x hochwerfen und in Pritschhaltung fangen.
 
           **Trainer-Details:** Laufen, Reagieren und Ball in einem. Fänger wechseln oft, damit niemand lange „dran“ bleibt.
+      - icon: 🛡️
+        phase: Abwehr-Reihe 1
+        dauer: 10
+        titel: 'Abwehr-Reihe 1: Überkreuzwürfe mit zwei Bällen'
+        bild: bilder/abwehr-ueberkreuz.svg
+        inhalt: |-
+          **Ablauf:** Jedes Kind hat zwei Bälle, in jeder Hand einen. Beide Bälle werden über Kreuz geworfen: die rechte Hand wirft zur linken Hand, die linke Hand zur rechten. Dabei fliegt ein Ball etwas höher als der andere, so stoßen sie nicht zusammen. Das schult die Auge-Hand-Koordination und ist der Einstieg in unsere Abwehr-Aufbaureihe.
+
+          * **Kennenlernen (3 Min):** Erst nur ein Ball von rechts nach links und zurück, Wurf etwa bis Kopfhöhe.
+          * **Über Kreuz (4 Min):** Beide Bälle über Kreuz, Fänge in Folge zählen.
+          * **Rekord (3 Min):** 30 Sekunden, wie viele Fänge ohne Fehler? Rekord merken, er kommt in den nächsten Stufen wieder.
+          * 🟢 Nacheinander: rechts wirft, kurz danach links wirft, dann beide fangen.
+          * 🔵 Beide Bälle gleichzeitig über Kreuz.
+          * 🔴 Gleichzeitig, und vor dem Fangen einmal in die Hände klatschen oder kurz in die Hocke gehen.
+
+          **Trainer-Details:** Würfe nicht zu hoch (bis Kopfhöhe), Blick auf die Bälle und nicht auf die Hände. Fangen mit weichen Händen vor dem Körper. Wenn es nicht klappt: einen Ball durch einen Softball oder ein Tuch ersetzen. Original-Übung im VolleyCorner-Video (Link unten, nur mit Anmeldung).
+        varianten:
+          6-8: Alle gleichzeitig, jedes Kind mit zwei Bällen.
+          9-12: 'Bei Ballmangel Paare mit zwei Bällen: einer wirft, einer zählt, nach 1 Minute wechseln.'
+        link: https://www.volleycorner.com/v/c91d5f1a-9004-4ff6-b4f4-286ae7da6670
       - icon: 🧱
         phase: Basics
         dauer: 10
@@ -2408,7 +3031,7 @@ monate:
           9-12: 4–5 Kleinfelder quer zur Halle (Leinen/Langbänke). Kein Kind wartet länger als ein Spiel.
       - icon: 🧘
         phase: Abschluss
-        dauer: 10
+        dauer: 5
         titel: Kontakt-Rekord & Stufen-Check
         inhalt: |-
           **Ablauf:** Kurz im Kreis sitzen.
@@ -2420,7 +3043,7 @@ monate:
   - name: Woche 4
     einheiten:
     - name: TE 7
-      datum: 2026-12-11
+      datum: 2027-01-15
       dauer: 90
       titel: 'Check-Woche: Aufschlag & Annahme'
       schwerpunkt:
@@ -2445,6 +3068,25 @@ monate:
         varianten:
           6-8: Trainer macht mit und gibt Tempo vor.
           9-12: Zwei Kinder dürfen abwechselnd eine Aufgabe ansagen.
+      - icon: 🛡️
+        phase: Abwehr-Reihe 2
+        dauer: 10
+        titel: 'Abwehr-Reihe 2: Überkreuz in der Abwehrstellung'
+        bild: bilder/abwehr-ueberkreuz-stellung.svg
+        inhalt: |-
+          **Ablauf:** Wie Stufe 1, aber jetzt aus der tiefen Abwehrstellung und mit Füßen. Jedes Kind mit zwei Bällen, Platz für zwei Seitschritte nach links und rechts.
+
+          * **Tief werfen (3 Min):** In der Abwehrstellung über Kreuz werfen und fangen, der Po bleibt unten.
+          * **Tippeln (3 Min):** Während die Bälle fliegen, schnell auf den Fußballen tippeln, dann fangen.
+          * **Seitschritt (4 Min):** Bälle über Kreuz hoch, ein Seitschritt nach links (oder rechts), dann fangen. Abwechselnd die Seite.
+          * 🟢 Nur einen Ball über Kreuz, dafür mit Seitschritt.
+          * 🔵 Zwei Bälle, ein Seitschritt.
+          * 🔴 Zwei Bälle, zwei Seitschritte, oder auf Ansage des Partners „links!“/„rechts!“.
+
+          **Trainer-Details:** **Abwehrstellung:** Füße etwas mehr als schulterbreit, Knie gebeugt und vor den Zehen, Gewicht auf den Fußballen, Po tief, Oberkörper leicht nach vorn, Arme locker vor dem Körper. Die Augen sind beim Ball, nicht bei den Füßen. Wer beim Seitschritt hochkommt, wirft etwas höher und hat so mehr Zeit.
+        varianten:
+          6-8: Alle gleichzeitig in Paaren, Trainer geht von Paar zu Paar.
+          9-12: 'Paare über die Halle verteilen. Bei Ballmangel 3er-Gruppen: einer übt, einer wirft, einer holt Bälle, nach jeder Serie wechseln.'
       - icon: 🎯
         phase: Technik I
         dauer: 25
@@ -2465,7 +3107,7 @@ monate:
           9-12: Drei Stationen gleichzeitig.
       - icon: 🎯
         phase: Technik II
-        dauer: 15
+        dauer: 10
         titel: Freies Üben der schwächsten Station
         bild: bilder/paare-halle.svg
         inhalt: |-
@@ -2479,7 +3121,7 @@ monate:
           9-12: Drei bis vier 3er-Gruppen gleichzeitig, jede mit eigenem Ball.
       - icon: 🏆
         phase: Abschlussspiel
-        dauer: 35
+        dauer: 30
         titel: Kaiserturnier 3:3
         bild: bilder/kaiser-3v3.svg
         inhalt: |-
@@ -2505,7 +3147,7 @@ monate:
 
           **Trainer-Details:** Rekorde und Aufsteiger kurz notieren. Lob für Verbesserung, nicht nur für die Besten.
     - name: TE 8
-      datum: 2026-12-16
+      datum: 2027-01-20
       tag: Freitag
       dauer: 120
       titel: Monatsturnier 3:3
@@ -2516,7 +3158,7 @@ monate:
       uebungen:
       - icon: 🏃‍♂️
         phase: Warm-up
-        dauer: 15
+        dauer: 10
         titel: Lieblings-Fangspiel
         bild: bilder/lieblings-fangspiel.svg
         inhalt: |-
@@ -2527,6 +3169,23 @@ monate:
           * Zum Schluss jedes Kind mit Ball: 20x hochwerfen und in Pritschhaltung fangen.
 
           **Trainer-Details:** Laufen, Reagieren und Ball in einem. Fänger wechseln oft, damit niemand lange „dran“ bleibt.
+      - icon: 🛡️
+        phase: Abwehr-Reihe 3
+        dauer: 10
+        titel: 'Abwehr-Reihe 3: Fallball: Welcher kommt?'
+        bild: bilder/abwehr-fallball.svg
+        inhalt: |-
+          **Ablauf:** Paare, A hält in jeder ausgestreckten Hand einen Ball auf Schulterhöhe. B steht 2–3 m vor A in Abwehrstellung. A lässt ohne Vorwarnung einen Ball fallen, B startet und fängt ihn, bevor er ein zweites Mal aufspringt. Nach 8 Bällen wechseln.
+
+          **Einstieg (2 Min):** Überkreuzwürfe aus Stufe 1, jedes Kind wählt seine Farbe 🟢🔵🔴.
+          * 🟢 2 m Abstand, Ball darf zweimal aufspringen.
+          * 🔵 3 m Abstand, Ball darf einmal aufspringen.
+          * 🔴 3 m Abstand, A lässt manchmal beide Bälle kurz nacheinander fallen, B fängt beide.
+
+          **Trainer-Details:** **Abwehrstellung:** Füße etwas mehr als schulterbreit, Knie gebeugt und vor den Zehen, Gewicht auf den Fußballen, Po tief, Oberkörper leicht nach vorn, Arme locker vor dem Körper. Die Augen sind beim Ball, nicht bei den Füßen. B schaut auf beide Hände von A, nicht auf das Gesicht. Der erste Schritt geht schnell und flach in Richtung Ball. Abstand so wählen, dass jedes Kind etwa die Hälfte der Bälle erreicht.
+        varianten:
+          6-8: Alle gleichzeitig in Paaren, Trainer geht von Paar zu Paar.
+          9-12: 'Paare über die Halle verteilen. Bei Ballmangel 3er-Gruppen: einer übt, einer wirft, einer holt Bälle, nach jeder Serie wechseln.'
       - icon: 🎯
         phase: Technik I
         dauer: 15
@@ -2571,7 +3230,7 @@ monate:
           9-12: 4–5 Kleinfelder quer zur Halle (Leinen/Langbänke). Kein Kind wartet länger als ein Spiel.
       - icon: 🧘
         phase: Abschluss
-        dauer: 15
+        dauer: 10
         titel: Kontakt-Rekord & Stufen-Check
         inhalt: |-
           **Ablauf:** Kurz im Kreis sitzen.
@@ -2587,7 +3246,7 @@ monate:
   - name: Woche 1
     einheiten:
     - name: TE 1
-      datum: 2026-12-18
+      datum: 2027-01-22
       dauer: 90
       titel: Schlagwurf und Schlag aus dem Stand
       schwerpunkt:
@@ -2631,6 +3290,23 @@ monate:
         varianten:
           6-8: Alle in einer Reihe nebeneinander, Trainer prüft jedes Kind einzeln.
           9-12: 'Zwei Linien, auf jeder Linie Paare: eines springt, eines prüft.'
+      - icon: 🛡️
+        phase: Abwehr-Reihe 4
+        dauer: 10
+        titel: 'Abwehr-Reihe 4: Fallball mit Bagger'
+        bild: bilder/abwehr-fallball-bagger.svg
+        inhalt: |-
+          **Ablauf:** Wie Stufe 3, aber B fängt nicht mehr: B läuft zum fallenden Ball, stoppt, baut das Brett und baggert den Ball nach dem Aufspringen hoch zu A zurück. A fängt. Nach 8 Bällen wechseln.
+
+          **Einstieg (2 Min):** Überkreuzwürfe aus Stufe 1, jedes Kind wählt seine Farbe 🟢🔵🔴.
+          * 🟢 Ball darf zweimal aufspringen, Bagger nur hoch (A darf laufen).
+          * 🔵 Ball darf einmal aufspringen, Bagger so hoch, dass A ohne Schritt fängt.
+          * 🔴 A hält die Bälle tiefer (Hüfthöhe): B muss den Ball ohne Aufspringen erreichen.
+
+          **Trainer-Details:** **Abwehrstellung:** Füße etwas mehr als schulterbreit, Knie gebeugt und vor den Zehen, Gewicht auf den Fußballen, Po tief, Oberkörper leicht nach vorn, Arme locker vor dem Körper. Die Augen sind beim Ball, nicht bei den Füßen. Erst stehen, dann spielen: der Ball wird nie im Laufen gebaggert. Brett früh bilden, Knie beugen, nicht mit den Armen schlagen.
+        varianten:
+          6-8: Alle gleichzeitig in Paaren, Trainer geht von Paar zu Paar.
+          9-12: 'Paare über die Halle verteilen. Bei Ballmangel 3er-Gruppen: einer übt, einer wirft, einer holt Bälle, nach jeder Serie wechseln.'
       - icon: 🎯
         phase: Technik I
         dauer: 15
@@ -2665,7 +3341,7 @@ monate:
           9-12: 'Zwei Netze/Stationen: Pos IV und Pos II.'
       - icon: 🧠
         phase: Spielform
-        dauer: 15
+        dauer: 10
         titel: 'Angriff oder Lob: 2:2'
         bild: bilder/2v2-angriff.svg
         inhalt: |-
@@ -2681,7 +3357,7 @@ monate:
           9-12: 4–5 Kleinfelder quer zur Halle (Leinen/Langbänke). Kein Kind wartet länger als ein Spiel.
       - icon: 🏆
         phase: Abschlussspiel
-        dauer: 15
+        dauer: 10
         titel: Kaiserturnier 2:2
         bild: bilder/kaiser-2v2.svg
         inhalt: |-
@@ -2707,7 +3383,7 @@ monate:
 
           **Trainer-Details:** Rekorde und Aufsteiger kurz notieren. Lob für Verbesserung, nicht nur für die Besten.
     - name: TE 2
-      datum: 2027-01-13
+      datum: 2027-01-27
       tag: Freitag
       dauer: 120
       titel: Anlauf lernen
@@ -2718,7 +3394,7 @@ monate:
       uebungen:
       - icon: 🏃‍♂️
         phase: Warm-up
-        dauer: 15
+        dauer: 10
         titel: Anlauf-Rhythmus
         bild: bilder/anlauf.svg
         inhalt: |-
@@ -2730,6 +3406,23 @@ monate:
           * Zum Schluss: Anlauf und Absprung, dabei einen Ball, der vom Trainer hochgehalten wird, mit der Schlaghand berühren.
 
           **Trainer-Details:** Laut mitsprechen lassen („Links – Rechts-Links – Hoch!“). Linkshänder spiegelverkehrt.
+      - icon: 🛡️
+        phase: Abwehr-Reihe 5
+        dauer: 10
+        titel: 'Abwehr-Reihe 5: Seitschritt-Abwehr links und rechts'
+        bild: bilder/abwehr-seitschritt.svg
+        inhalt: |-
+          **Ablauf:** Paare, A wirft aus 4 m abwechselnd 1–2 m links und rechts neben B. B kommt mit Seitschritten hinter den Ball, stoppt in Abwehrstellung und baggert hoch zu A zurück. Serien zu 6 Bällen, dann wechseln.
+
+          **Einstieg (2 Min):** Überkreuzwürfe aus Stufe 1, jedes Kind wählt seine Farbe 🟢🔵🔴.
+          * 🟢 Ball 1 m neben B, B hat vor jedem Wurf Zeit, in die Mitte zurückzukommen.
+          * 🔵 Ball 2 m neben B, Würfe im festen Rhythmus links – rechts – links.
+          * 🔴 A entscheidet frei über die Seite, B muss den Wurf lesen.
+
+          **Trainer-Details:** **Seitschritt:** Der Fuß auf der Ballseite geht zuerst, der andere zieht nach. Die Füße kreuzen nie, die Hüfte bleibt tief und der Kopf auf gleicher Höhe (nicht hüpfen). Erst stehen, dann spielen. Nach jedem Ball zurück zur Mitte. Zwei Hütchen links und rechts helfen als Orientierung.
+        varianten:
+          6-8: Alle gleichzeitig in Paaren, Trainer geht von Paar zu Paar.
+          9-12: 'Paare über die Halle verteilen. Bei Ballmangel 3er-Gruppen: einer übt, einer wirft, einer holt Bälle, nach jeder Serie wechseln.'
       - icon: 🎯
         phase: Technik I
         dauer: 15
@@ -2805,7 +3498,7 @@ monate:
           9-12: 4–5 Kleinfelder quer zur Halle (Leinen/Langbänke). Kein Kind wartet länger als ein Spiel.
       - icon: 🧘
         phase: Abschluss
-        dauer: 10
+        dauer: 5
         titel: Kontakt-Rekord & Stufen-Check
         inhalt: |-
           **Ablauf:** Kurz im Kreis sitzen.
@@ -2817,7 +3510,7 @@ monate:
   - name: Woche 2
     einheiten:
     - name: TE 3
-      datum: 2027-01-15
+      datum: 2027-01-29
       dauer: 90
       titel: Angriff mit Zuspiel
       schwerpunkt:
@@ -2858,6 +3551,23 @@ monate:
         varianten:
           6-8: 'Eine Reihe, Trainer hält den Ball. Wartezeit kurz halten: nach jedem Sprung direkt wieder anstellen.'
           9-12: 'Zwei Stationen: an einer hält der Trainer den Ball, an der anderen üben Paare die Pendel-Arme.'
+      - icon: 🛡️
+        phase: Abwehr-Reihe 6
+        dauer: 10
+        titel: 'Abwehr-Reihe 6: Abwehr gegen den Schlag aus dem Stand'
+        bild: bilder/abwehr-schlag.svg
+        inhalt: |-
+          **Ablauf:** 3er-Gruppe: A schlägt aus dem Stand (wie im Schlagwurf geübt) aus 5–6 m auf B. B wehrt mit Bagger hoch zu C ab, C steht seitlich am Netz und fängt. C bringt den Ball zurück zu A. Nach 6 Bällen eine Position weiter.
+
+          **Einstieg (2 Min):** Überkreuzwürfe aus Stufe 1, jedes Kind wählt seine Farbe 🟢🔵🔴.
+          * 🟢 A wirft mit Schlagwurf statt zu schlagen, direkt auf B.
+          * 🔵 A schlägt locker direkt auf B.
+          * 🔴 A schlägt einen Schritt links oder rechts neben B, B kommt mit Seitschritt hin.
+
+          **Trainer-Details:** **Abwehrstellung:** Füße etwas mehr als schulterbreit, Knie gebeugt und vor den Zehen, Gewicht auf den Fußballen, Po tief, Oberkörper leicht nach vorn, Arme locker vor dem Körper. Die Augen sind beim Ball, nicht bei den Füßen. B steht schon tief, bevor A schlägt, und bleibt ruhig: das Brett wird nur hingehalten, nicht geschwungen, damit der Ball hoch und nicht weit fliegt. Schläger schlagen kontrolliert, es geht um gute Abwehrbälle, nicht um harte Schläge.
+        varianten:
+          6-8: Zwei 3er-Gruppen; bei einem Kind übrig spielt der Trainer mit.
+          9-12: Drei bis vier 3er-Gruppen gleichzeitig, nach jeder Serie von 6 Bällen eine Position weiter.
       - icon: 🎯
         phase: Technik I
         dauer: 10
@@ -2874,7 +3584,7 @@ monate:
           9-12: Paare an Wand, Netz und Hallenmitte verteilen. Bei Ballmangel 3er-Gruppen mit fliegendem Wechsel nach 10 Kontakten.
       - icon: 🎯
         phase: Technik II
-        dauer: 25
+        dauer: 20
         titel: Angriff nach Zuspiel
         bild: bilder/angriff-zuspiel.svg
         inhalt: |-
@@ -2905,7 +3615,7 @@ monate:
           9-12: 4–5 Kleinfelder quer zur Halle (Leinen/Langbänke). Kein Kind wartet länger als ein Spiel.
       - icon: 🏆
         phase: Abschlussspiel
-        dauer: 15
+        dauer: 10
         titel: Kaiserturnier 3:3
         bild: bilder/kaiser-3v3.svg
         inhalt: |-
@@ -2931,7 +3641,7 @@ monate:
 
           **Trainer-Details:** Rekorde und Aufsteiger kurz notieren. Lob für Verbesserung, nicht nur für die Besten.
     - name: TE 4
-      datum: 2027-01-20
+      datum: 2027-02-03
       tag: Freitag
       dauer: 120
       titel: 'Abwehr: Bälle retten'
@@ -2942,7 +3652,7 @@ monate:
       uebungen:
       - icon: 🏃‍♂️
         phase: Warm-up
-        dauer: 15
+        dauer: 10
         titel: Ball-Hüter
         bild: bilder/ball-hueter.svg
         inhalt: |-
@@ -2953,6 +3663,23 @@ monate:
           * Zum Schluss jedes Kind mit Ball: 20x hochwerfen und in Pritschhaltung fangen.
 
           **Trainer-Details:** Laufen, Reagieren und Ball in einem. Fänger wechseln oft, damit niemand lange „dran“ bleibt.
+      - icon: 🛡️
+        phase: Abwehr-Reihe 7
+        dauer: 10
+        titel: 'Abwehr-Reihe 7: Lesen, laufen, abwehren'
+        bild: bilder/abwehr-lesen.svg
+        inhalt: |-
+          **Ablauf:** 3er-Gruppe wie in Stufe 6. Jetzt zeigt A vor dem Schlag mit dem freien Arm an, wohin er schlägt: links, rechts oder kurz. B läuft in die Richtung, stoppt und wehrt hoch zu C ab. Später ohne Zeigen: B liest die Schulter und den Arm von A.
+
+          **Einstieg (2 Min):** Überkreuzwürfe aus Stufe 1, jedes Kind wählt seine Farbe 🟢🔵🔴.
+          * 🟢 A zeigt die Richtung an und wirft mit Schlagwurf.
+          * 🔵 A zeigt an und schlägt.
+          * 🔴 A zeigt nicht mehr an, B liest die Schlagrichtung.
+
+          **Trainer-Details:** **Abwehrstellung:** Füße etwas mehr als schulterbreit, Knie gebeugt und vor den Zehen, Gewicht auf den Fußballen, Po tief, Oberkörper leicht nach vorn, Arme locker vor dem Körper. Die Augen sind beim Ball, nicht bei den Füßen. **Seitschritt:** Der Fuß auf der Ballseite geht zuerst, der andere zieht nach. Die Füße kreuzen nie, die Hüfte bleibt tief und der Kopf auf gleicher Höhe (nicht hüpfen). Erst stehen, dann spielen. Das ist der Abschluss der Abwehr-Reihe: Danach folgt in dieser Einheit „Abwehr im Paar“. Kurz fragen: Was hat dir am meisten geholfen, die Augen, die Füße oder die Stellung?
+        varianten:
+          6-8: Zwei 3er-Gruppen; bei einem Kind übrig spielt der Trainer mit.
+          9-12: Drei bis vier 3er-Gruppen gleichzeitig, nach jeder Serie von 6 Bällen eine Position weiter.
       - icon: 🎯
         phase: Technik II
         dauer: 15
@@ -3026,7 +3753,7 @@ monate:
           9-12: 4–5 Kleinfelder quer zur Halle (Leinen/Langbänke). Kein Kind wartet länger als ein Spiel.
       - icon: 🧘
         phase: Abschluss
-        dauer: 10
+        dauer: 5
         titel: Kontakt-Rekord & Stufen-Check
         inhalt: |-
           **Ablauf:** Kurz im Kreis sitzen.
@@ -3038,7 +3765,7 @@ monate:
   - name: Woche 3
     einheiten:
     - name: TE 5
-      datum: 2027-01-22
+      datum: 2027-02-05
       dauer: 90
       titel: Spielen mit allen Elementen
       schwerpunkt:
@@ -3150,7 +3877,7 @@ monate:
 
           **Trainer-Details:** Rekorde und Aufsteiger kurz notieren. Lob für Verbesserung, nicht nur für die Besten.
     - name: TE 6
-      datum: 2027-01-27
+      datum: 2027-02-10
       tag: Freitag
       dauer: 120
       titel: Wettkampf-Situationen
@@ -3255,7 +3982,7 @@ monate:
   - name: Woche 4
     einheiten:
     - name: TE 7
-      datum: 2027-01-29
+      datum: 2027-02-12
       dauer: 90
       titel: 'Abschluss-Check: alle Basics'
       schwerpunkt:
@@ -3339,7 +4066,7 @@ monate:
 
           **Trainer-Details:** Rekorde und Aufsteiger kurz notieren. Lob für Verbesserung, nicht nur für die Besten.
     - name: TE 8
-      datum: 2027-02-03
+      datum: 2027-02-17
       tag: Freitag
       dauer: 120
       titel: Abschlussturnier
